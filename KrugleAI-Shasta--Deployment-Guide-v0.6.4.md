@@ -1,8 +1,7 @@
-# KrugleAI Shasta デプロイメントガイド
-
+# KrugleAI Shasta Deployment Guide
 **バージョン**: v0.6.4-beta
 
-- [KrugleAI Shasta デプロイメントガイド](#krugleai-shasta-デプロイメントガイド)
+- [KrugleAI Shasta  Deployment Guide](#krugleai-shasta- Deployment Guide)
 - [macOS](#macos)
   - [前提条件](#前提条件)
     - [最小ハードウェア仕様](#最小ハードウェア仕様)
