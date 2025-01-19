@@ -43,15 +43,8 @@
 
 ### KrugleAI Shastaサービス
 
-[こちら](../../wiki)のKrugleAI Shasta Deployment Guideに従って、KrugleAI Shastaサービスをデプロイします。
+KrugleAI Shasta Deployment Guideに従って、KrugleAI Shastaサービスをデプロイします。
 
-### KrugleAI Base Proサービス（オプション）
-
-> 重要: 従来のKrugleAI Base Basicは廃止され、メンテナンスされていません。代わりにKrugleAI Shastaサービスを使用してください。
->
-#### GPUを搭載したLinuxサーバーにデプロイ
-
-GPUアクセラレーションを使用したLinuxサーバーへのデプロイは、推論速度の大幅な向上とパフォーマンスの向上を提供します。[Krugle AI Baseサーバーデプロイメントガイド](https://github.com/krugle2/Krugle-AI/wiki/KrugleAI-Base-Server-Deployment-Guide)に従ってください。
 
 ### KLiP for VSCode
 
