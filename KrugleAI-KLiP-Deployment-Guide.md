@@ -3,7 +3,7 @@
 **バージョン**: v0.6.4-beta
 
 <div align="center">
-<img width="500" alt="KLiP" src="logo.png">
+<img width="500" alt="KLiP" src="https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/logo.png">
 </div>
 
 - [KrugleAI KLiP Deployment Guide](#krugleai-klip-DeploymentGuide)
@@ -57,31 +57,31 @@ GPUアクセラレーションを使用したLinuxサーバーへのデプロイ
 
 1. VSCode拡張マーケットプレイスで「klip」を検索してインストールします。
 
-![](install_klip1.png)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip1.png)
 
 [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Krugle-AI.klip)のKLiP拡張機能で「インストール」をクリックします。
 
-![](install_klip2.png)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip2.png)
 
 インストール後、左のサイドバーにKLiPのロゴが表示されます。クリックするとKLiP拡張機能が開きます。
 
-<img width="400" alt="image" src="quick_start.png">
+<img width="400" alt="image" src="https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/quick_start.png">
 
 KLiPをVS Codeの右側のサイドバーに移動することを強くお勧めします。これにより、KLiPを使用している間もファイルエクスプローラーがアクセス可能になり、サイドバーはキーボードショートカット（cmd/ctrl + option/alt + B）で簡単に切り替えられます。
 
-![](dnd.gif)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/dnd.gif)
 
 2. KLiPを初めてインストールして開くと、右下隅に警告メッセージが表示されます。これは、KrugleAIライセンスの設定が必要であることを意味します。
 
-![](install_klip3.png)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip3.png)
 
 KLiPの設定が自動的に開きます。以下に示すように、Krugle Enterpriseサーバーのホストを入力します。Krugle Enterpriseサーバーで認証が有効になっている場合は、ユーザー名を入力します。そうでない場合は、ユーザー名フィールドは空白のままにします。
 
-![](install_klip4.png)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip4.png)
 
 3. VSCode全体を再起動します。代わりに、macOSではショートカット `CMD + SHIFT + P`、他のプラットフォームでは `CTRL + SHIFT + P` を入力してウィンドウをリロードします。その後、「ウィンドウをリロード」オプションを選択します。
 
-![](install_klip5.png)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip5.png)
 
 Krugle Enterpriseサーバーで認証が有効になっている場合、エラーメッセージが表示され、「パスワードを入力してください」と求められます。この問題を解決するには、[こちらのガイド](./user_guide_ja.md#why-klip-is-not-activated)に従ってください。
 
@@ -93,7 +93,7 @@ Krugle Enterpriseサーバーで認証が有効になっている場合、エラ
 
 1. 拡張機能から「@installed klip」を検索してKLiPをアンインストールします。
 
-![](upgrade_klip.png)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/upgrade_klip.png)
 
 2. VSCode拡張マーケットプレイスから「KLiP」を見つけて再インストールします。
 
@@ -103,7 +103,7 @@ Krugle Enterpriseサーバーで認証が有効になっている場合、エラ
 
 > ❗️ セットアップウィザードを実行する前に、config.sonのバックアップを取ってください。
 
-![](upgrade_klip2.png)
+![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/upgrade_klip2.png)
 
 [👉🏻 詳細を読む](./user_guide_ja.md#quickstart)
 
