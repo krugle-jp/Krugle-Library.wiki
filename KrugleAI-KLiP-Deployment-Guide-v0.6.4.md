@@ -43,7 +43,7 @@
 
 ### KrugleAI Shastaサービス
 
-[こちら](../Shasta/deployment_guide_ja.md)のガイドに従って、KrugleAI Shastaサービスをデプロイします。
+[こちら](../../wiki)のKrugleAI Shasta Deployment Guideに従って、KrugleAI Shastaサービスをデプロイします。
 
 ### KrugleAI Base Proサービス（オプション）
 
