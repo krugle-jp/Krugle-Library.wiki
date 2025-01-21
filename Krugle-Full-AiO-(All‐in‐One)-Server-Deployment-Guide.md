@@ -37,7 +37,7 @@
 
 #### 最低ハードウェア仕様
 
-- CPU: 16コア以上　※GPU搭載サーバの場合は8コア以上
+- CPU: 16コア以上　※NVIDIA GPU搭載サーバの場合は8コア以上
 - ディスク:  
   - / ~500GB - システムボリューム
   - /data ~2TB - データボリューム
@@ -51,10 +51,10 @@
 - 各サーバーモジュールはDockerイメージとして提供されます。
 - HTTPS用のサーバー証明書(.crt/.key)を準備してください。
 
-> AWS EC2利用の推奨構成
+> AWS EC2利用の最小構成
 
 GPU搭載の場合
-　AMI: Deep Learning OSS Nvidia Driver AMI GPU PyTorch 2.5.1 (Ubuntu 22.04) 
+　AMI: Deep Learning OSS Nvidia Driver AMI GPU PyTorch 2.5 (Ubuntu 22.04) 
 　EC2: g4dn.2xlarge 以上
 
 GPU非搭載の場合：
