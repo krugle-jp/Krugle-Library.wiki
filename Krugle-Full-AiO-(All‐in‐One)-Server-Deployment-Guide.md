@@ -37,7 +37,7 @@
 
 #### 最低ハードウェア仕様
 
-- CPU: 16コア
+- CPU: 16コア以上　※GPU搭載サーバの場合は8コア以上
 - ディスク:  
   - / ~500GB - システムボリューム
   - /data ~2TB - データボリューム
@@ -53,8 +53,13 @@
 
 > AWS EC2利用の推奨構成
 
-AMI: ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-xxx~
-EC2: c5a.8xlarge 以上
+GPU搭載の場合
+　AMI: Deep Learning OSS Nvidia Driver AMI GPU PyTorch 2.5.1 (Ubuntu 22.04) 
+　EC2: g4dn.2xlarge 以上
+
+GPU非搭載の場合：
+　AMI: ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-xxx~
+　EC2: c5a.8xlarge 以上
 
 #### 必須ライブラリ
 
