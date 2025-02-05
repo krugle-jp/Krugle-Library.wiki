@@ -51,9 +51,9 @@ KASによる認証/認可を設定することにより、各サービスは以�
 
 
 
-## KASの設定
+## AiOサーバの設定
 
-1. AiOサーバにて、Krugleサービスを停止:
+1. Krugleサービスを停止:
 　`sudo systemctl stop krugle`
 
 
