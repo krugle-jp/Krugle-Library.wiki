@@ -26,13 +26,13 @@ KASによる認証/認可を設定することにより、各サービスは以�
 外部のLDAPサーバをご用意ください。
 今回の例では以下のような設定が投入されていることを前提とします。
 
-*   LDAPサーバ構成： OpenLDAP,phpLDAPadmin
-*   管理ログイン: cn=admin,dc=krugle,dc=com
-*   パスワード: password
-* 　使用ポート： 389/tcp
+* LDAPサーバ構成： OpenLDAP,phpLDAPadmin
+* 管理ログイン: cn=admin,dc=krugle,dc=com
+* パスワード: password
+* 使用ポート： 389/tcp
 
 **サンプルデータ構造 
-ユーザー名 -- 所属グループ
+> ユーザ設定　(ユーザー名 -- 所属グループ)
 * test_user1 - developers、qa
 * test_user2 - developers
 * test_user3 - developers
@@ -40,28 +40,40 @@ KASによる認証/認可を設定することにより、各サービスは以�
 * test_user5 - qa
 * test_user6 - qa、pm
 
-  グループ設定
+> グループ設定
 * developers  (cn=developers,ou=groups,dc=krugle,dc=com)
 * qa (cn=qa,ou=groups,dc=krugle,dc=com)
 * pm (cn=pm,ou=groups,dc=krugle,dc=com)
 
-  OU設定
+> OU設定
 * groups
 * users
 
 
 
-LDAP KAS 構成
-Krugle サービスを停止:sudo systemctl stop krugle
+## KASの設定
 
-Docker 構成を編集します。
+1. AiOサーバにて、Krugleサービスを停止:
+　`sudo systemctl stop krugle`
 
+
+2. Docker設定の変更:
+```shell
 vi /opt/krugle/docker-compose.yml
-filesystem-scmi サービス ボリュームに追加:
+```
 
+'filesystem-scmi'サービスの'volumes'配下（160行〜）に以下の項目を追加
+
+```yaml
 - /opt/krugle/scmi/filesystem-scmi/ldap1.properties:/opt/scmi/filesystem-scmi-runtime/ldap1.properties
-LDAP 設定を構成します。
+```
+
+3. LDAP設定の投入:
+```shell
 vi /opt/krugle/scmi/filesystem-scmi/ldapkas.properties
+```
+
+```properties
 # Use this switch to enable or disable this plugin (default is enabled=true)
 enabled=true
 
@@ -74,33 +86,74 @@ enabled=true
 #excludeGroups=group1,group2,user*
 
 ldap.systems=ldap1
-LDAP 接続プロパティを設定します。
+```
+
+4. LDAPコネクションプロパティの作成:
+```shell
 vi /opt/krugle/scmi/filesystem-scmi/ldap1.properties
+```
+
+```properties
 ldapHost=YOUR_LDAP_SERVER_HOST
 ldapPort=389
-ldapRootContext=OU=users,DC=krugle,DC=org
-ldapGroupBase=OU=groups,DC=krugle,dc=org
+ldapRootContext=OU=users,DC=krugle,DC=com
+ldapGroupBase=OU=groups,DC=krugle,dc=com
 ldapMailAttributeName=mail
-ldapManagerDn=CN=admin,DC=krugle,DC=org
-ldapManagerPassword=admin
+ldapManagerDn=CN=admin,DC=krugle,DC=com
+ldapManagerPassword=YOUR_ADMIN_PASSWORD
 ldapAuthenticationTypes=SIMPLE
 ldapAllowMultipleOus=false
 ldapSsl=false
 ldapUserNameFormat=cn={0}
-Krugle サービスを開始します:sudo systemctl start krugle
-ハブ構成
-認証方法として「Krugle認証サービス（KAS）」を選択します
-KASコネクタURLを入力
-有効な資格情報を使用して構成をテストし、保存します
-画像
+```
 
-KrugleAI Web 構成
-編集/opt/krugle/ai-core/settings_live.py：
+5. KrugleAI-Webで使用するユーザーを設定
+```shell
+vi /opt/krugle/ai-core/settings_live.py
+```
 
-KE_USERNAME = "test_user2"
-KE_PASSWORD = "test_user2"
-KLiP 構成
-返信: https://github.com/krugle2/Krugle-AI/blob/main/KLiP/user_guide.md#invalid-credentials-for
+```python
+27  KE_USERNAME = "test_user2"
+28  KE_PASSWORD = "password"
+```
 
-メッセージを編集
-この変更を説明する短いメッセージをここに記入してください。(オプション)
+
+5. Krugleサービスを再起動: `sudo systemctl start krugle`
+
+
+## 管理者UIからの設定
+1. ConfigurationタブのAuthenticationメニューに移動
+2. Editボタンを押下
+3. Krugle Authentication Service(KAS)を選択
+4. LDAP KAS URLには、'http://YOUR_AIO_SERVER:8748/kas' を指定 
+5. テスト用ユーザー名とパスワードを指定してSave
+![image](https://github.com/user-attachments/assets/17a63b9c-7d4c-4705-b61e-c0321807ee2b)
+
+6. 以下の画面にてテスト結果を確認
+<img width="697" alt="image" src="https://github.com/user-attachments/assets/6defd82b-effc-4847-9104-d8464df14485" />
+
+ 
+
+
+## KLiPの設定
+![image](https://github.com/user-attachments/assets/4f12fc8d-7ab1-450f-8bf6-ef90d02e4310)
+
+
+## プロジェクトのアクセス制御を設定
+1. 管理UIのProjectsタブに移動
+<img width="798" alt="image" src="https://github.com/user-attachments/assets/82576369-af1a-41a2-8f32-1ba8417475b0" />
+2. 任意のプロジェクトのProject Nameをクリック
+3. Project Details画面中、最下段に'Access control:'の項目があることを確認
+4. ’Edit'ボタンから編集画面に移動
+5. 最下段の'Set Groups'にて、LDAPサーバで設定したグループを選択
+<img width="810" alt="image" src="https://github.com/user-attachments/assets/c16f9c24-aa72-4d65-8de6-1341689a3a62" />
+6. 'Save' -> 'Next' -> 'Finish'で設定を反映
+
+
+以上で設定は完了です。
+
+Krugle Search (k7)にアクセスすると、以下のログイン画面が出ることをご確認ください。
+<img width="618" alt="image" src="https://github.com/user-attachments/assets/e318a025-a2dc-442c-9138-4214a59a6ec1" />
+
+
+
