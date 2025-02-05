@@ -133,24 +133,25 @@ vi /opt/krugle/ai-core/settings_live.py
 <img width="697" alt="image" src="https://github.com/user-attachments/assets/6defd82b-effc-4847-9104-d8464df14485" />
 
  
+## プロジェクトのアクセス制御を設定
+1. 管理UIのProjectsタブに移動
+2. 任意のプロジェクトのProject Nameをクリック
+3. Project Details画面中、最下段に'Access control:'の項目があることを確認
+4. ’Edit'ボタンから編集画面に移動
+5. 最下段の'Set Groups'にて、LDAPサーバで設定したグループを選択
+<img width="810" alt="image" src="https://github.com/user-attachments/assets/c16f9c24-aa72-4d65-8de6-1341689a3a62" />
+
+6. 'Save' -> 'Next' -> 'Finish'で設定を反映
 
 
 ## KLiPの設定
 ![image](https://github.com/user-attachments/assets/4f12fc8d-7ab1-450f-8bf6-ef90d02e4310)
 
 
-## プロジェクトのアクセス制御を設定
-1. 管理UIのProjectsタブに移動
-<img width="798" alt="image" src="https://github.com/user-attachments/assets/82576369-af1a-41a2-8f32-1ba8417475b0" />
-2. 任意のプロジェクトのProject Nameをクリック
-3. Project Details画面中、最下段に'Access control:'の項目があることを確認
-4. ’Edit'ボタンから編集画面に移動
-5. 最下段の'Set Groups'にて、LDAPサーバで設定したグループを選択
-<img width="810" alt="image" src="https://github.com/user-attachments/assets/c16f9c24-aa72-4d65-8de6-1341689a3a62" />
-6. 'Save' -> 'Next' -> 'Finish'で設定を反映
-
 
 以上で設定は完了です。
+
+## 動作の確認
 
 Krugle Search (k7)にアクセスすると、以下のログイン画面が出ることをご確認ください。
 <img width="618" alt="image" src="https://github.com/user-attachments/assets/e318a025-a2dc-442c-9138-4214a59a6ec1" />
