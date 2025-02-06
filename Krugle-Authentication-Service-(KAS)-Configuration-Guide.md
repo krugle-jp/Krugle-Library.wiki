@@ -114,8 +114,8 @@ vi /opt/krugle/ai-core/settings_live.py
 ```
 
 ```python
-27  KE_USERNAME = "test_user2"
-28  KE_PASSWORD = "password"
+27  KE_USERNAME = "YOUR_USERID"
+28  KE_PASSWORD = "YOUR_PASSWORD"
 ```
 
 
