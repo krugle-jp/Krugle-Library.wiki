@@ -1,1 +1,1 @@
-Copyright reserved for Krugle Inc. 2025
+©2025 Krugle Inc. All rights reserved.
