@@ -129,7 +129,7 @@ vi /opt/krugle/ai-core/settings_live.py
 5. テスト用ユーザー名とパスワードを指定してSave
 ![image](https://github.com/user-attachments/assets/17a63b9c-7d4c-4705-b61e-c0321807ee2b)
 
-6. 以下の画面にてテスト結果を確認
+6. 以下の画面に遷移することを確認
 <img width="697" alt="image" src="https://github.com/user-attachments/assets/6defd82b-effc-4847-9104-d8464df14485" />
 
  
