@@ -51,7 +51,7 @@ KASによる認証/認可を設定することにより、各サービスは以�
 
 
 
-## AiOサーバの設定
+## [AiOサーバ]　環境設定
 
 1. Krugleサービスを停止:
 　`sudo systemctl stop krugle`
@@ -121,7 +121,7 @@ vi /opt/krugle/ai-core/settings_live.py
 5. Krugleサービスを再起動: `sudo systemctl start krugle`
 
 
-## 管理者UIからの設定
+## [管理UI] KASの設定
 1. ConfigurationタブのAuthenticationメニューに移動
 2. Editボタンを押下
 3. Krugle Authentication Service(KAS)を選択
@@ -133,7 +133,7 @@ vi /opt/krugle/ai-core/settings_live.py
 <img width="697" alt="image" src="https://github.com/user-attachments/assets/6defd82b-effc-4847-9104-d8464df14485" />
 
  
-## プロジェクトのアクセス制御を設定
+## [管理UI]　プロジェクト毎の権限設定
 1. 管理UIのProjectsタブに移動
 2. 任意のプロジェクトのProject Nameをクリック
 3. Project Details画面中、最下段に'Access control:'の項目があることを確認
@@ -144,7 +144,7 @@ vi /opt/krugle/ai-core/settings_live.py
 6. 'Save' -> 'Next' -> 'Finish'で設定を反映
 
 
-## KLiPの設定
+## [KLiP] ログイン設定
 ![image](https://github.com/user-attachments/assets/4f12fc8d-7ab1-450f-8bf6-ef90d02e4310)
 
 
