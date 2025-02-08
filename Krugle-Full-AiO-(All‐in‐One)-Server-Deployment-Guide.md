@@ -149,6 +149,7 @@ Krugle Full AiOインストーラーをKrugleダウンロードウェブサイ�
 PEM形式の証明書ファイル`krugle-aio-installer/krugle/kng/kse/ssl/server.crt`およびキー ファイル`krugle-aio-installer/krugle/kng/kse/ssl/server.key`を編集/置換して、独自の証明書とキーにしてください。
 
 ※自己証明書を使用される場合、以下の手順を例に証明書を作成／配置してください。
+
 '''shell
 % cd krugle-aio-installer/krugle/kng/kse/ssl
 % openssl req -newkey rsa:4096 -nodes -sha256 -keyout server.key -x509 -days 3650 -out server.crt
