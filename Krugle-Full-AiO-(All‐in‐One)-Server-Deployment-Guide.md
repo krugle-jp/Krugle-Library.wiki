@@ -208,6 +208,31 @@ PEM形式の証明書ファイル`krugle-aio-installer/krugle/kng/kse/ssl/server
 % cd krugle-aio-installer/
 % sudo ./install.sh
 ```
+```
+Have you read the README.md? (Y/N, default: Y):
+```
+README.md参照の確認
+
+```
+Enable KrugleAI Web UI? (default: Y): 
+```
+AI-web導入の確認　（デフォルト：Y）
+
+```
+Enable KrugleAI MRE (Model Runtime Environment, formerly known as Shasta)? (default: Y): 
+```
+Krugle Code LLM(Shasta)導入の確認 (デフォルト：Y）
+
+```
+Who should set up the firewall?
+    - a. Let Krugle set up the firewall rules automatically
+    - b. I want to set up the firewall myself
+    (default: a): 
+```
+ufw設定の確認　(デフォルト：a)
+
+
+
 
 Krugleサービスは`/opt/krugle`にインストールされ、Krugleデータは`/data/krugle`に配置されます。
 
