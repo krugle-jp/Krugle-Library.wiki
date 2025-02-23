@@ -160,6 +160,6 @@ Krugle Search (k7)にアクセスすると、以下のログイン画面が出�
 
 ## 注意事項
 KASサービスを停止する場合、以下の3てんにご注意ください。
-　1. 管理画面からKASサービスを停止
-　2. /opt/krugle/ai-web/settings_live.py のKE_USERNAME/KE_PASSWORDの設定内容を削除
-　3. KLiPで設定されたKlip:Krugle Enterprise Usernameの設定内容を削除
+1. 管理画面からKASサービスを停止
+2. /opt/krugle/ai-web/settings_live.py のKE_USERNAME/KE_PASSWORDの設定内容を削除
+3. KLiPで設定されたKlip:Krugle Enterprise Usernameの設定内容を削除
