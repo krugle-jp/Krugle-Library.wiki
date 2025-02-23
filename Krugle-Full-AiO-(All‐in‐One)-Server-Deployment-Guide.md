@@ -130,24 +130,34 @@ RHEL/CentOSの場合:
 
 ---
 
-### バージョンアップの場合の手順
+## バージョンアップの場合の手順 ##
 1. 管理画面のプロジェクト一覧画面から'Mass Export'でクロール設定のバックアップを取得
 2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　
 ```shell
-% mkdir /tmp/backup/
-% mv /opt/krugle/scmi/data/ /tmp/backup/
+mkdir /tmp/backup/
+mv /opt/krugle/scmi/data/ /tmp/backup/
 ```
+ バージョンアップ終了後に/opt/krugle/scmi/data以下に戻してください。
+
 3. 前バージョンのインストーラーを削除
 ```shell
-% rm -rf /root/krugle-aio-installer/
+rm -rf /root/krugle-aio-installer/
 ```
 4. 全バージョンのアンインストール
 ```shell
-% sudo ./opt/krugle/uninstall.sh
+cd /opt/krugle
+bash ./uninstall.sh
 ```
+Krugleデータを削除するかを選択できます。(デフォルト:N = 保持)
+
+```shell
+Do you want to keep Krugle data on the server or remove it? Please make your decision carefully.
+Remove Krugle data? (Y/N, default: N): 
+```
+
 5. サーバーのリスタート
 ```shell
-% sudo reboot
+sudo reboot
 ```
 
 
