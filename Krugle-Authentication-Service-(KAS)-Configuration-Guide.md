@@ -63,7 +63,7 @@ KASによる認証/認可を設定することにより、各サービスは以�
 vi /opt/krugle/docker-compose.yml
 ```
 
-'filesystem-scmi'サービスの'volumes'配下（160行〜）に以下の項目を追加
+'filesystem-scmi'サービスの'volumes'配下（145行〜）に以下の項目を追加
 
 ```yaml
 - /opt/krugle/scmi/filesystem-scmi/ldap1.properties:/opt/scmi/filesystem-scmi-runtime/ldap1.properties
@@ -89,7 +89,7 @@ enabled=true
 ldap.systems=ldap1
 ```
 
-4. LDAPコネクションプロパティの作成:
+4. LDAPコネクションプロパティの編集:
 ```shell
 vi /opt/krugle/scmi/filesystem-scmi/ldap1.properties
 ```
