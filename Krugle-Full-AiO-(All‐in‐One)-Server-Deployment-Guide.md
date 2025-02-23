@@ -17,7 +17,7 @@
       - [必須ライブラリ](#必須ライブラリ)
     - [アップグレードの場合](#アップグレードの場合)
     - [インストーラーの実行](#インストーラーの実行)
-  - [構成](#構成)
+  - [補足](#補足)
   - [アンインストール](#アンインストール)
   - [サービス管理](#サービス管理)
     - [Krugleサービスの開始](#krugleサービスの開始)
@@ -221,27 +221,25 @@ Krugleサービスを開始できます。
 
 **インストールウィザード**
 
-Krugle Enterprise管理コンソールを使用するには、まずKrugle Enterpriseインストールウィザードを使用してネットワークにKrugle Enterpriseをインストールする必要があります。
+ライセンスをご購入いただいたお客様は、まずKrugle Enterpriseインストールウィザードに従ってカスタマー登録をしていただく必要があります。
 
-ブラウザを開き、URL `http://<Krugleが稼働しているシステム>:8080/install/welcome.html`にアクセスして、登録画面にアクセスします。ここで、Krugleシステムのルート管理アカウント（ユーザー名とパスワード）を登録および作成できます。
+1. ブラウザにてURL `https://<AIOサーバ>/admin/install/welcome.html`にアクセス - 'NEXT'
+2. `Registration`ステップでは、会社名/エイリアスと、データ暗号化に使用されるKrugleキーチェーンのパスワードを入力してください
+3. `Admin Account`ステップでは、管理者のメールアドレスとパスワードを入力します。このパスワードは以後`admin`ユーザーとしてログインする際に使用します。
+4. `SMTP`ステップは、エラー発報先のメール情報を設定します。不必要であればスキップしてください。
+5. `Authentication`ステップは、ここではスキップしてください。認証を設定される場合、別ドキュメント「KAS Configuration Guilde」に従ってください。
 
-`Registration`ステップでは、会社名/エイリアスと、データ暗号化に使用されるKrugleキーチェーンのパスワードを入力してください。
-
-`Admin Account`ステップでは、管理者のメールアドレスとパスワードを入力します。その後、`admin`をユーザー名として、このパスワードを使用してKrugle Enterprise管理コンソールにログインできます。
-
-メール通知にメールを使用しない場合は、`SMTP`ステップをスキップしてください。これは後でKrugle Enterprise管理コンソール内で設定できます。
-
-現時点では、`Authentication`ステップを無視してもかまいません。これは、SAML、AD、LDAP、IBM Jazz SSOなどのシングルサインオン（SSO）のためにKrugle認証サービスを設定するためのものです。
 
 **ライセンスキーのインストール/更新**
 
-`admin/<上記STEP_4で設定したパスワード>`の資格情報を使用してKrugle Enterprise管理コンソールにログインします。`Configuration`タブに移動し、左側のメニューから`License Keys`をクリックします。`License Keys Token`セクションで`Generate`ボタンをクリックします。生成されたライセンストークンをKrugleサポートエンジニアに共有して、Krugle Enterprise商用ライセンスをリクエストします。
+1. ブラウザにて、URL `https://<AIOサーバ>/admin/`にアクセス  user:admin, password:(上記`Registration`ステップで設定したパスワード)
+2. `Configuration`タブに移動し、左側のメニューから`License Keys`をクリック
+3. `License Keys Token`セクションで`Generate`ボタンをクリック 
+   生成されたライセンストークンを御社担当Krugleエンジニアにご送付ください
+4. `Krugleライセンスキー`と`KrugleAIライセンスキー`の2つのライセンスが発行され次第、同ページの`Update`ボタンから適用(Apply)してください
 
-`Base License`と`Data Limit License`の2つのライセンスを受け取ります。`License Keys`メニューに戻り、ページの`Update`ボタンを選択します。`Base License`と`Data Limit License`をそれぞれ貼り付けてください。
 
-これで、サーバーの登録が完了しました。
-
-## 構成
+## 補足
 
 > 注：以下の操作は任意であり、インストールには必要ありません。
 
@@ -289,8 +287,7 @@ bash ./uninstall.sh
 ```
 
 Krugleデータを保持するか、削除するかを選択できます。
-
-```shell
+```
 Do you want to keep Krugle data on the server or remove it? Please make your decision carefully.
 Remove Krugle data? (Y/N, default: N): 
 ```
@@ -298,48 +295,6 @@ Remove Krugle data? (Y/N, default: N):
 ---
 
 
-## アップグレード
-
-インストール開始前に以下の手順で旧バージョンのアンインストールをしてください。
-
-1. 管理画面のプロジェクト一覧画面から'Mass Export'でクロール設定のバックアップを取得
-
-2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　
-```shell
-mkdir /tmp/backup/
-mv /opt/krugle/scmi/data/ /tmp/backup/
-```
- バージョンアップ終了後に/opt/krugle/scmi/data以下に戻してください。
-
-3. 前バージョンのインストーラーを削除
-```shell
-rm -rf /root/krugle-aio-installer/
-```
-
-4. Krugleサービスの停止
-```shell
-sudo systemctl stop krugle
-sudo systemctl shasta
-```
-
-5. 旧バージョンのアンインストール
-```shell
-cd /opt/krugle
-bash ./uninstall.sh
-```
-Krugleデータを削除するかを選択できます。(デフォルト:N = 保持)
-
-```shell
-Do you want to keep Krugle data on the server or remove it? Please make your decision carefully.
-Remove Krugle data? (Y/N, default: N): 
-```
-
-6. サーバーのリスタート
-```shell
-sudo reboot
-```
-
----
 
 ## サービス管理
 
