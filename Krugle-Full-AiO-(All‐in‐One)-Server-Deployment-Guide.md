@@ -163,7 +163,7 @@ RHEL/CentOSの場合:
 ```
 Krugleデータを削除するかを選択できます。(デフォルト:N = 保持)
 
-```shell
+```
 Do you want to keep Krugle data on the server or remove it? Please make your decision carefully.
 Remove Krugle data? (Y/N, default: N): 
 ```
