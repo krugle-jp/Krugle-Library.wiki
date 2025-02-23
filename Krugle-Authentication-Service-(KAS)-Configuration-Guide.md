@@ -114,8 +114,8 @@ vi /opt/krugle/ai-core/settings_live.py
 ```
 
 ```python
-27  KE_USERNAME = "YOUR_USERID"
-28  KE_PASSWORD = "YOUR_PASSWORD"
+KE_USERNAME = "YOUR_USERID"
+KE_PASSWORD = "YOUR_PASSWORD"
 ```
 
 
@@ -158,4 +158,8 @@ Krugle Search (k7)にアクセスすると、以下のログイン画面が出�
 <img width="618" alt="image" src="https://github.com/user-attachments/assets/e318a025-a2dc-442c-9138-4214a59a6ec1" />
 
 
-
+## 注意事項
+KASサービスを停止する場合、以下の3てんにご注意ください。
+　1. 管理画面からKASサービスを停止
+　2. /opt/krugle/ai-web/settings_live.py のKE_USERNAME/KE_PASSWORDの設定内容を削除
+　3. KLiPで設定されたKlip:Krugle Enterprise Usernameの設定内容を削除
