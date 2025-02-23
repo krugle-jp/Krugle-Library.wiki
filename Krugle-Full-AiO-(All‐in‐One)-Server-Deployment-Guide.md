@@ -140,26 +140,26 @@ RHEL/CentOSの場合:
 
 2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　
 ```shell
-mkdir /tmp/backup/
-mv /opt/krugle/scmi/data/ /tmp/backup/
+% mkdir /tmp/backup/
+% mv /opt/krugle/scmi/data/ /tmp/backup/
 ```
  バージョンアップ終了後に/opt/krugle/scmi/data以下に戻してください。
 
 3. 前バージョンのインストーラーを削除
 ```shell
-rm -rf /root/krugle-aio-installer/
+% rm -rf /root/krugle-aio-installer/
 ```
 
 4. Krugleサービスの停止
 ```shell
-sudo systemctl stop krugle
-sudo systemctl shasta
+% sudo systemctl stop krugle
+% sudo systemctl shasta
 ```
 
 5. 旧バージョンのアンインストール
 ```shell
-cd /opt/krugle
-bash ./uninstall.sh
+% cd /opt/krugle
+% bash ./uninstall.sh
 ```
 Krugleデータを削除するかを選択できます。(デフォルト:N = 保持)
 
@@ -170,7 +170,7 @@ Remove Krugle data? (Y/N, default: N):
 
 6. サーバーのリスタート
 ```shell
-sudo reboot
+% sudo reboot
 ```
 
 ---
