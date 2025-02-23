@@ -208,6 +208,8 @@ PEM形式の証明書ファイル`krugle-aio-installer/krugle/kng/kse/ssl/server
 % cd krugle-aio-installer/
 % sudo ./install.sh
 ```
+以下の設問について、特別なご要望がなければデフォルトのままご回答ください。
+
 ```
 Have you read the README.md? (Y/N, default: Y):
 ```
