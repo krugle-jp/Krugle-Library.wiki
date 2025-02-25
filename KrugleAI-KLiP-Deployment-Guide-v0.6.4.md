@@ -70,7 +70,7 @@ KLiPをVS Codeの右側のサイドバーに移動することを強くお勧め
 
 KLiPの設定が自動的に開きます。以下に示すように、Krugle Enterpriseサーバーのホストを入力します。
 ‘’’
-http://(aio server):5668/
+http://(aio server):9100/
 ‘’’
 または
 ‘’’
