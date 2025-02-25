@@ -69,17 +69,17 @@ KLiPをVS Codeの右側のサイドバーに移動することを強くお勧め
 ![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip3.png)
 
 KLiPの設定が自動的に開きます。以下に示すように、Krugle Enterpriseサーバーのホストを入力します。
-‘’’
+<img width="555" alt="image" src="https://github.com/user-attachments/assets/36309940-3398-4f98-8c3c-671a5c43ec99" />
+```shell
 http://(aio server):9100/
-‘’’
+```
 または
-‘’’
+```shell
 https://(aio server)/know-api/
-‘’’
+```
 
 Krugle Enterpriseサーバーで認証が有効になっている場合は、ユーザー名を入力します。そうでない場合は、ユーザー名フィールドは空白のままにします。
 
-![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip4.png)
 
 3. VSCode全体を再起動します。代わりに、macOSではショートカット `CMD + SHIFT + P`、他のプラットフォームでは `CTRL + SHIFT + P` を入力してウィンドウをリロードします。その後、「ウィンドウをリロード」オプションを選択します。
 
