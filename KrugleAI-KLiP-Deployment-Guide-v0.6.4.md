@@ -68,7 +68,16 @@ KLiPをVS Codeの右側のサイドバーに移動することを強くお勧め
 
 ![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip3.png)
 
-KLiPの設定が自動的に開きます。以下に示すように、Krugle Enterpriseサーバーのホストを入力します。Krugle Enterpriseサーバーで認証が有効になっている場合は、ユーザー名を入力します。そうでない場合は、ユーザー名フィールドは空白のままにします。
+KLiPの設定が自動的に開きます。以下に示すように、Krugle Enterpriseサーバーのホストを入力します。
+‘’’
+http://(aio server):5668/
+‘’’
+または
+‘’’
+https://(aio server)/know-api/
+‘’’
+
+Krugle Enterpriseサーバーで認証が有効になっている場合は、ユーザー名を入力します。そうでない場合は、ユーザー名フィールドは空白のままにします。
 
 ![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/install_klip4.png)
 
