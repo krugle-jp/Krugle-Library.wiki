@@ -291,41 +291,44 @@ Krugleサービスを開始できます。
 
 ## 補足
 
-> 注：以下の操作は任意であり、インストールには必須ではありません。
+`※ 以下の操作は任意であり、インストールには必須ではありません。`
 
-1. **ヒープサイズ**
+**ヒープサイズの調整**
 
 このセクションでは、大規模なコードリポジトリやファイルを扱う際にKrugleのパフォーマンスを向上させるためのパラメーター最適化方法について説明します。
 
 Krugle HUBサービスのデフォルトのヒープサイズは4096 MB、Krugle Solrには8192 MBが割り当てられています。インデックス作成とクエリのニーズに基づいてJavaヒープサイズを調整してください。
 
-Hubの設定を変更するには、以下の手順に従います。
+* Hubの設定を変更するには、以下の手順に従います。
 
-a. テキストエディタを使用して、`/opt/krugle/kng/hub-entrypoint.sh`にある`hub-entrypoint.sh`ファイルを開きます:
+1. テキストエディタを使用して、`/opt/krugle/kng/hub-entrypoint.sh`にある`hub-entrypoint.sh`ファイルを開きます:
 
 ```shell
 % vi /opt/krugle/kng/hub-entrypoint.sh
 ```
 
-b. `-Xms`と`-Xmx`の値を希望の値に変更します。例：
+2. `-Xms`と`-Xmx`の値を希望の値に変更します。例：
 
 ```shell
 % java -Dkrugle.mode=live -Xms512m -Xmx8192m -jar /opt/kng/kng-hub.jar
 ```
 
-Solrの設定を変更するには、以下の手順を実行します。
 
-a. テキストエディタを使用して、`/opt/krugle/kng/solr.in.sh`にある`solr.in.sh`ファイルを開きます:
+* Solrの設定を変更するには、以下の手順を実行します。
+
+1. テキストエディタを使用して、`/opt/krugle/kng/solr.in.sh`にある`solr.in.sh`ファイルを開きます:
 
 ```shell
 % vi /opt/krugle/kng/solr.in.sh
 ```
 
-b. `SOLR_HEAP`の値を希望の値に調整します。例えば：
+2. `SOLR_HEAP`の値を希望の値に調整します。例えば：
 
 ```shell
 SOLR_HEAP="16000m"
 ```
+
+---
 
 ## アンインストール
 
