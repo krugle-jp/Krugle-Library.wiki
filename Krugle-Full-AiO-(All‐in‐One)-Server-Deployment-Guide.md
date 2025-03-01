@@ -258,7 +258,8 @@ Krugleサービスを開始できます。
 3. `Admin Account`設定では、管理者のメールアドレスとパスワードを入力します。このパスワードは以後`admin`ユーザーとしてログインする際に使用します。
 4. `SMTP`設定では、エラー発報先のメール情報を設定します。不必要であればスキップしてください。
 5. `Authentication`設定は、ここではスキップしてください。
-　`※ 認証を設定される場合、AiOサーバ構築完了後に別ドキュメント「KAS Configuration Guilde」に従ってください。`
+
+　※ `認証を設定される場合、AiOサーバ構築完了後に別ドキュメント「KAS Configuration Guilde」に従ってください。`
 
 
 
@@ -268,9 +269,11 @@ Krugleサービスを開始できます。
 　`※このステップは初期構築時のみ必要です。バージョンアップの際にはスキップしてください。`
 
 1. ブラウザにて、URL `https://<AIOサーバ>/admin/`にアクセス
+
    ※ user:admin, password:(上記`Registration`ステップで設定したパスワード)
 2. `Configuration`タブに移動し、左側のメニューから`License Keys`をクリック
 3. `License Keys Token`セクションで`Generate`ボタンをクリック
+
    ※ 生成されたライセンストークンを御社担当Krugleエンジニアにご送付ください
 4. `Krugleライセンスキー`と`KrugleAIライセンスキー`の2つのライセンスが発行され次第、同ページの`Update`ボタンから適用(`Apply`)してください
 
@@ -304,7 +307,7 @@ Krugle HUBサービスのデフォルトのヒープサイズは4096 MB、Krugle
 
 * Hubの設定を変更するには、以下の手順に従います。
 
-1. テキストエディタを使用して、`/opt/krugle/kng/hub-entrypoint.sh`にある`hub-entrypoint.sh`ファイルを開きます:
+1. テキストエディタを使用して、`/opt/krugle/kng/hub-entrypoint.sh`ファイルを開きます:
 
 ```shell
 % vi /opt/krugle/kng/hub-entrypoint.sh
