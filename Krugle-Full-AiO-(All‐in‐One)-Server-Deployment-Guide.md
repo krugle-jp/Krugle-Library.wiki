@@ -249,8 +249,8 @@ Krugleサービスを開始できます。
 
 
 ### カスタマー登録（商用ユーザーのみ）
-
-ライセンスをご購入いただいたお客様は、まずKrugle Enterpriseインストールウィザードに従ってカスタマー登録をしていただく必要があります。
+　* バージョンアップの際には不要ですのでこのステップはスキップしてください。
+ライセンスをご購入いただいたお客様は、まずKrugle Enterpriseインストールウィザードに従って初回のみカスタマー登録をしていただく必要があります。
 
 1. ブラウザにてURL `https://<AIOサーバ>/admin/install/welcome.html`にアクセス - 'NEXT'
 2. `Registration`ステップでは、会社名/エイリアスと、データ暗号化に使用されるKrugleキーチェーンのパスワードを入力してください
@@ -262,12 +262,23 @@ Krugleサービスを開始できます。
 
 
 ### ライセンス登録
+　* バージョンアップの際は不要です。このステップはスキップしてください。
 
 1. ブラウザにて、URL `https://<AIOサーバ>/admin/`にアクセス  user:admin, password:(上記`Registration`ステップで設定したパスワード)
 2. `Configuration`タブに移動し、左側のメニューから`License Keys`をクリック
 3. `License Keys Token`セクションで`Generate`ボタンをクリック 
    生成されたライセンストークンを御社担当Krugleエンジニアにご送付ください
 4. `Krugleライセンスキー`と`KrugleAIライセンスキー`の2つのライセンスが発行され次第、同ページの`Update`ボタンから適用(Apply)してください
+
+
+
+
+### ライセンス確認
+1. ブラウザにて、URL `https://<AIOサーバ>/admin/`にアクセス  user:admin, password:(上記`Registration`ステップで設定したパスワード)
+2. `Configuration`タブに移動し、左側のメニューから`License Keys`をクリック
+3.　表示されいるライセンスの内容をご確認ください
+
+
 
 
 ## 補足
