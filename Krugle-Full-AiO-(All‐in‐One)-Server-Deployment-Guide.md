@@ -142,8 +142,8 @@ RHEL/CentOSの場合:
 
 2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　
 ```shell
-% mkdir /data/krugle/backup/
-% mv /opt/krugle/scmi/data/ /data/krugle/backup/
+% mkdir /data/krugle-backup/
+% mv /opt/krugle/scmi/data/ /data/krugle-backup/
 ```
  バージョンアップ終了後に/opt/krugle/scmi/data以下に戻してください。
 
