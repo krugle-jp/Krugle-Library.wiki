@@ -53,6 +53,7 @@ KASによる認証/認可を設定することにより、各サービスは以�
 
 
 ## [AiOサーバ]　環境設定
+ ※ Filesystem SCMIの設定が完了している必要がありますのでご確認ください。
 
 1. Krugleサービスを停止:
 　`sudo systemctl stop krugle`
