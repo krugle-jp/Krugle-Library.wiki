@@ -60,11 +60,11 @@ KrugleAI Shastaは、高速かつ高パフォーマンスを実現する次世�
 
 Shastaをダウンロードし、パッケージをMacの任意の場所に解凍します（例: `~/Documents/shasta-darwin`）。
 
-`~/Documents/shasta-darwin/shasta.conf`を編集し、`YOUR_KE_HOST`をKrugle EnterpriseサーバーのURL('https://(aio)/know-api/')に置き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
+`~/Documents/shasta-darwin/shasta.conf`を編集し、`https://localhost/know-api`中の`localhost`をAIOサーバのアドレスに書き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
-YOUR_KE_HOST
+https://localhost/know-api
 YOUR_KE_USERNAME
 YOUR_KE_PASSWORD
 ```
@@ -150,11 +150,11 @@ Windows 11 24H2以降では、WMICがインストールされていることを�
 
 Shastaをダウンロードし、アーカイブの名前を`shasta-win.zip`に変更します。パッケージをWindowsの任意の場所に解凍します（例: `c:\shasta-win`）。
 
-`c:\shasta-win\shasta.conf`を編集し、`YOUR_KE_HOST`をKrugle EnterpriseサーバーのURL('https://(aio)/know-api/')に置き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
+`c:\shasta-win\shasta.conf`を編集し、`https://localhost/know-api`中の`localhost`をAIOサーバのアドレスに書き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
-YOUR_KE_HOST
+https://localhost/know-api
 YOUR_KE_USERNAME
 YOUR_KE_PASSWORD
 ```
@@ -233,12 +233,12 @@ cd c:\shasta-win\
 ### ステップ1: 設定
 
 Shastaをダウンロードし、パッケージをマシンの任意の場所に解凍します（例: `/opt/shasta-0.6.0`）。
-Krugle EnterpriseサーバーのURL('https://(aio)/know-api/')に置き換えてください。
+`https://localhost/know-api`中の`localhost`をAIOサーバのアドレスに書き換えてください。
 認証が有効な場合は、`/opt/shasta-0.6.0/shasta.conf`を編集し、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`を適宜置き換えます。
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
-YOUR_KE_HOST
+https://localhost/know-api
 YOUR_KE_USERNAME
 YOUR_KE_PASSWORD
 ```
@@ -252,7 +252,7 @@ cd /opt/shasta-0.6.0
 sudo bash ./install.sh
 ```
 
-「Krugle Enterpriseサーバーホスト」を入力するように求められます。Krugle EnterpriseサーバーのURL('https://(aio)/know-api/')を指定してください。
+「Krugle Enterpriseサーバーホスト」を入力するように求められます。Krugle EnterpriseサーバーのURL 'https://(aio)/know-api/' を指定してください。
 
 ```text
 Krugle Enterpriseサーバーホストを入力してください: 
