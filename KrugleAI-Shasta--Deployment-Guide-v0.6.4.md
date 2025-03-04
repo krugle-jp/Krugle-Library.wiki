@@ -252,10 +252,10 @@ cd /opt/shasta-0.6.0
 sudo bash ./install.sh
 ```
 
-「Krugle Enterpriseサーバーホスト」を入力するように求められます。Krugle EnterpriseサーバーのURL 'https://(aio)/know-api/' を指定してください。
+`Enter your Krugle Enterprise API URL:`という設問には、Krugle EnterpriseサーバーのURL 'https://(aio)/know-api/' を指定してください。
 
 ```text
-Krugle Enterpriseサーバーホストを入力してください: 
+Enter your Krugle Enterprise API URL: 
 ```
 
 モデルの選択を求められます。最新のモデル `KrugleAI Code 10B` を選択することをお勧めします。このモデルはパフォーマンスが向上しており、コード移行などの専門的なタスクに調整されています。
