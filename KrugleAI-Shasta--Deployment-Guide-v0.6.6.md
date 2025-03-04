@@ -1,5 +1,5 @@
 # KrugleAI Shasta Deployment Guide
-**バージョン**: v0.6.4-beta
+**バージョン**: v0.6.6-beta
 
 - [KrugleAI Shasta  Deployment Guide](#krugleai-shasta- Deployment Guide)
 - [macOS](#macos)
