@@ -147,6 +147,7 @@ KE_PASSWORD = "YOUR_PASSWORD"
 
 ## [Shasta] ログイン設定
 AIO以外で個別に構築されたShastaある場合、shasta.confファイルのKRUGLE_USERNAMEとKRUGLE_USERPASSWORDを任意のユーザIDとパスワードに置き換えてください。
+<img width="343" alt="image" src="https://github.com/user-attachments/assets/1ce39f5a-aa9f-4018-8ba2-4dd95bb85d75" />
 
 
 
