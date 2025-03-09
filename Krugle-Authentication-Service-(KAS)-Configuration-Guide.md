@@ -108,6 +108,7 @@ ldapAllowMultipleOus=false
 ldapSsl=false
 ldapUserNameFormat=cn={0}
 ```
+ 注）ldapManagerDn/Passwordには、ドメインユーザ参照権限のある一般ユーザIDをご指定ください。
 
 5. KrugleAI-Webで使用するユーザーを設定
 ```shell
