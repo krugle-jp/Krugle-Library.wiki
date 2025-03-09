@@ -130,9 +130,11 @@ KE_PASSWORD = "YOUR_PASSWORD"
 3. Krugle Authentication Service(KAS)を選択
 4. LDAP KAS URLには、'http://YOUR_AIO_SERVER:8748/kas' を指定 
 5. テスト用ユーザー名とパスワードを指定してSave
+
 <img width="757" alt="image" src="https://github.com/user-attachments/assets/c7d4f911-f3e5-47cf-bc76-d84415aacaee" />
 
 6. 以下の画面に遷移することを確認
+
 <img width="697" alt="image" src="https://github.com/user-attachments/assets/6defd82b-effc-4847-9104-d8464df14485" />
 
  
