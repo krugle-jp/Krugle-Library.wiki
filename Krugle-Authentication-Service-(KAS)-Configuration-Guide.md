@@ -119,7 +119,7 @@ vi /opt/krugle/ai-core/settings_live.py
 KE_USERNAME = "YOUR_USERID"
 KE_PASSWORD = "YOUR_PASSWORD"
 ```
-
+注）KrugleAI-Webで処理可能なプロジェクトはKE_USERNAMEで設定されたユーザIDの持つ参照権限に依存しますのでご注意ください。
 
 5. Krugleサービスを再起動: `sudo systemctl start krugle`
 
