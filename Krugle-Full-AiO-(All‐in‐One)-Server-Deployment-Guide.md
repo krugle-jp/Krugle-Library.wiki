@@ -142,9 +142,16 @@ RHEL/CentOSの場合:
 2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　
 ```shell
 % mkdir /data/krugle-backup/
-% mv /opt/krugle/scmi/data/ /data/krugle-backup/
+% cp -r /opt/krugle/scmi/data/ /data/krugle-backup/
+% cp /opt/krugle/scmi/filesystem-scmi/ldap* /data/krugle-backup/
 ```
- バージョンアップ終了後に/opt/krugle/scmi/data以下に戻してください。
+
+ install.shの正常終了後、以下の手順にて以前のデータを回復してください。
+```shell
+% cp -r /data/krugle-backup/data /opt/krugle/scmi/
+% cp /data/krugle-backup/ldap* /opt/krugle/scmi/filesystem-scmi/
+% sudo systemctl restart krugle
+```
 
 3. 前バージョンのインストーラーを削除
 ```shell
@@ -234,7 +241,6 @@ ufw設定の確認　(デフォルト：a)
 
 
 
-
 Krugleサービスは`/opt/krugle`にインストールされ、Krugleデータは`/data/krugle`に配置されます。
 
 1. **Krugleの起動**
@@ -243,6 +249,14 @@ Krugleサービスを開始できます。
 
 ```shell
 % sudo systemctl start krugle
+```
+
+* アップデートの場合
+ install.shの正常終了後、以下の手順にて以前のデータを回復してください。
+```shell
+% cp -r /data/krugle-backup/data /opt/krugle/scmi/
+% cp /data/krugle-backup/ldap* /opt/krugle/scmi/filesystem-scmi/
+% sudo systemctl restart krugle
 ```
 
 
