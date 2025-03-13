@@ -140,6 +140,7 @@ RHEL/CentOSの場合:
 1. 管理画面のプロジェクト一覧画面から'Mass Export'でクロール設定のバックアップを取得
 
 2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　（*install.shの正常終了後に手動でのデータ回復手順がありますのでご注意ください。)
+
 ```shell
 % mkdir /data/krugle-backup/
 % cp -r /opt/krugle/scmi/data/ /data/krugle-backup/
