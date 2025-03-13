@@ -15,7 +15,7 @@
     - [前提条件](#前提条件)
       - [最低ハードウェア仕様](#最低ハードウェア仕様)
       - [必須ライブラリ](#必須ライブラリ)
-    - [アップグレードの場合](#アップグレードの場合)
+    - [バージョンアップの場合](#バージョンアップの場合)
     - [インストーラーの実行](#インストーラーの実行)
     - [カスタマー登録](#カスタマー登録)
     - [ライセンス登録](#ライセンス登録)
@@ -133,27 +133,20 @@ RHEL/CentOSの場合:
 
 ---
 
-### アップグレードの場合
+### バージョンアップの場合
 
 インストール開始前に以下の手順で旧バージョンのアンインストールをしてください。
 
 1. 管理画面のプロジェクト一覧画面から'Mass Export'でクロール設定のバックアップを取得
 
-2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　
+2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　（*install.shの正常終了後に手動でのデータ回復手順がありますのでご注意ください。)
 ```shell
 % mkdir /data/krugle-backup/
 % cp -r /opt/krugle/scmi/data/ /data/krugle-backup/
 % cp /opt/krugle/scmi/filesystem-scmi/ldap* /data/krugle-backup/
 ```
 
- install.shの正常終了後、以下の手順にて以前のデータを回復してください。
-```shell
-% cp -r /data/krugle-backup/data /opt/krugle/scmi/
-% cp /data/krugle-backup/ldap* /opt/krugle/scmi/filesystem-scmi/
-% sudo systemctl restart krugle
-```
-
-3. 前バージョンのインストーラーを削除
+3. 旧バージョンのインストーラーを削除
 ```shell
 % rm -rf /root/krugle-aio-installer/
 ```
@@ -161,7 +154,7 @@ RHEL/CentOSの場合:
 4. Krugleサービスの停止
 ```shell
 % sudo systemctl stop krugle
-% sudo systemctl shasta
+% sudo systemctl stop shasta
 ```
 
 5. 旧バージョンのアンインストール
@@ -251,7 +244,7 @@ Krugleサービスを開始できます。
 % sudo systemctl start krugle
 ```
 
-* アップデートの場合
+* バージョンアップで一時退避データがある場合
  install.shの正常終了後、以下の手順にて以前のデータを回復してください。
 ```shell
 % cp -r /data/krugle-backup/data /opt/krugle/scmi/
