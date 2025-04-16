@@ -1,10 +1,7 @@
 # KrugleAI KLiP ユーザーガイド
 
 **バージョン**: v0.6.6-beta
-
-<div align="center">
-<img width="500" alt="KLiP" src="logo.png">
-</div>
+![image](https://github.com/user-attachments/assets/82c73e77-33f9-4832-88c9-444616f06295)
 
 - [KrugleAI KLiP ユーザーガイド](#krugleai-klip-ユーザーガイド)
   - [はじめに](#はじめに)
@@ -131,7 +128,7 @@ KLiPを使用すると、ワークフローをナビゲートしながら、生�
 
 ### コードを素早く簡単に理解する (Understand your code quickly and easily)
 
-![](code_explanation.gif)
+![image](https://github.com/user-attachments/assets/2bb64ab9-38df-46cd-95c0-e14809992c6f)
 
 コードに困ったとき、KLiPがそれを分解し、デバッグと理解を迅速化するための明確で簡潔な説明を提供します。
 
@@ -139,13 +136,13 @@ KLiPを使用すると、ワークフローをナビゲートしながら、生�
 
 ### スラッシュコマンドでアクションをトリガー (Trigger actions with slash commands)
 
-![](slash_commands.gif)
+![image](https://github.com/user-attachments/assets/0c815e0c-97c4-43a0-8ee8-ae4e29d70eed)
 
 KLiPのスラッシュコマンドを使うと、コーディング環境を離れずに迅速かつ効率的にアクションを実行できます。
 
 ### コンテキストにクラスやファイルを追加 (Add classes, files, and more into the context)
 
-![](add_context.gif)
+![image](https://github.com/user-attachments/assets/c5c617da-d302-4ca0-be72-f1bab4d748d0)
 
 チャットボックスにコンテキストをコピー＆ペーストすると、ワークフローが中断されることがあります。KLiPでは、現在のコンテキストにクラスやファイルなどを追加できるので、必要なものに一か所でアクセスできます。また、LLMの知識のカットオフの問題にも対処します。
 
@@ -153,19 +150,19 @@ KLiPのスラッシュコマンドを使うと、コーディング環境を離�
 
 作業中のコードを直接リファクタリングします。
 
-![](inline_edit_01.gif)
+![image](https://github.com/user-attachments/assets/724c5269-5ec8-49b6-8e30-c0e20a76fd4a)
 
 選択したコードに対して使用できるインライン編集ツールが組み込まれています。
 
-![](inline_edit_02.gif)
+![image](https://github.com/user-attachments/assets/bcff4746-c404-4897-8d57-89f4bcb26a9b)
 
 ### AIによるコード自動補完 (AI-powered code autocompletion) (🚧 実験的)
 
 KLiPは、AIによるコード自動補完をサポートしています。Tabキーを押すだけで簡単にコードの提案を得ることができます。
 
-![](ai_code_autocomplete.gif)
+![image](https://github.com/user-attachments/assets/77367efc-2da0-4c4e-9958-05e08b239d76)
 
-![](ai_code_autocomplete_02.gif)
+![image](https://github.com/user-attachments/assets/1b96d1c0-8a10-41dd-b714-985eb982a46b)
 
 ### 組織のコードとドキュメントを参照する
 
@@ -173,7 +170,7 @@ Krugle Enterpriseは、組織のコードベース、コードアーティファ
 
 KLiPを使用すると、Krugle Enterpriseプラットフォームにインデックスされたコードファイルやドキュメントを、ローカルにクローン、ダウンロード、インデックス化する必要なく、検索および閲覧することができます。
 
-![](ke_search.gif)
+![image](https://github.com/user-attachments/assets/807b68f0-b04f-41dd-b8fb-7427827ff3d0)
 
 ```json
 {
@@ -185,7 +182,7 @@ KLiPを使用すると、Krugle Enterpriseプラットフォームにインデ�
 
 コードベースに関する質問をしてください。
 
-![](codebase_retrieval.gif)
+![image](https://github.com/user-attachments/assets/8067d161-d75b-45c9-84d6-4b878162b594)
 
 KLiPはあなたのコードベースをインデックス化し、ワークスペース全体から最も関連性の高いコンテキストを自動的に引き出すことを可能にします。これは、エンベディングベースの取得とキーワード検索の組み合わせによって実現されます。デフォルトでは、すべてのエンベディングが計算され、ローカルに保存されます。
 
@@ -221,7 +218,7 @@ KLiPはあなたのコードベースをインデックス化し、ワークス�
 
 `@docs`コンテキストプロバイダーを使用すると、KLiP内で直接ドキュメントと対話できます。この機能により、任意の静的サイトやGitHubのマークダウンページをインデックス化し、コーディング中にドキュメントに簡単にアクセスして活用できるようになります。
 
-![](docs.gif)
+![image](https://github.com/user-attachments/assets/505c71c8-358c-4a3c-9b0a-32cae3766afc)
 
 `@docs`コンテキストプロバイダーは、指定されたドキュメントサイトをクロールしてエンベディングを生成し、それをローカルに保存します。このプロセスにより、ドキュメントコンテンツに迅速かつ効率的にアクセスできます。
 
@@ -229,13 +226,13 @@ KLiPはあなたのコードベースをインデックス化し、ワークス�
 
 独自のドキュメントを追加するには、[こちら](#documentation)をご覧ください。
 
-![](docs_add.gif)
+![image](https://github.com/user-attachments/assets/60acfa13-d313-40de-ad75-abe099f6ae81)
 
 ### Web検索モード
 
 KLiPは最新のインターネットデータを使用して質問に回答し、より正確で最新の情報を提供します。
 
-![](web_search.gif)
+![image](https://github.com/user-attachments/assets/6a69128d-1b4a-417b-af68-90531aa030db)
 
 config.jsonに、以下の例のようにスラッシュコマンド web を追加してください。無料のAPIキーは[serper.dev](https://serper.dev/)から取得できます。
 
@@ -243,7 +240,7 @@ config.jsonに、以下の例のようにスラッシュコマンド web を追�
 
 クイックレンズツールは、クラスや関数全体を迅速に選択して編集できるようにし、開発ワークフローを効率化します。カスタムクイックレンズツールを設定して、1回のクリックで複雑な操作を実行できます。
 
-![](quick_lens_actions.gif)
+![image](https://github.com/user-attachments/assets/f407b745-8a3b-434d-8137-d828a3aff657)
 
 #### 前提条件
 
@@ -251,7 +248,7 @@ config.jsonに、以下の例のようにスラッシュコマンド web を追�
 
 例えば、KLiP Quick LensをJavaで使用したい場合、VSCodeのJava言語を有効にしていない場合は、「Javaの拡張パック」を検索してインストールすることでLanguage Server Protocolを含めることができます。
 
-![](quick_lens_actions_prereq.png)
+![image](https://github.com/user-attachments/assets/1a05bffc-0174-4ba1-8335-d59c48e49bd3)
 
 #### クイックレンズツールの無効化方法
 
@@ -339,7 +336,7 @@ config.jsonに、以下の例のようにスラッシュコマンド web を追�
 
 カスタマイズしたプロンプトファイルを作成することで、共通のパターンを標準化し、チームとLLMプロンプトを共有できます。これらのファイルは、プロンプトの作成と使用を簡素化します。
 
-![](prompt_customization.gif)
+![image](https://github.com/user-attachments/assets/fb0b8949-1a42-4094-a480-c11836787ae9)
 
 #### クイックスタート
 
@@ -415,23 +412,23 @@ Write unit tests for the above selected code, following these instructions:
 
 履歴ページでチャット履歴を開き、チャットのタイトルを編集したり、チャットを削除したりできます。
 
-<img width="400" alt="履歴" src="history.gif">
+![image](https://github.com/user-attachments/assets/3a5d7d6c-a993-4c3b-90a6-0ee31e99ae5b)
 
 ### モデル設定
 
 リモートサーバーから別のKrugleAI 10Bモデルを追加するなどの特定のニーズがある場合は、チャットボックスからモデルを選択し、KrugleAI Shastaプロバイダーから新しい10Bモデルを追加できます。設定を変更するには、右下のギアアイコンをクリックして`config.json`ファイルを編集します。
 
-![](model_setup01.png)
+![image](https://github.com/user-attachments/assets/ec2acafe-67a9-484f-80ed-405354d078b1)
 
 KLiPはOpenAIモデルおよびOpenAI APIプロトコルと互換性のある任意のモデルもサポートしています。APIキーを追加し、詳細設定でAPIベースURLを指定するだけで利用できます。
 
-![](model_setup02.png)
+![image](https://github.com/user-attachments/assets/86ccc378-a4e4-422e-a407-4365bdd79404)
 
 ### ダッシュボード (Dashboard)
 
 ダッシュボードでは、インデックス状況やトークン使用状況などを確認できます。
 
-![](dashboard.png)
+![image](https://github.com/user-attachments/assets/69e7b91a-690c-469a-ad72-5017cef2908e)
 
 ---
 
@@ -441,15 +438,15 @@ KLiPはOpenAIモデルおよびOpenAI APIプロトコルと互換性のある任
 
 2. インストールが完了すると、左のサイドバーにKLiPのロゴが表示されます。それをクリックすると、KLiP拡張機能が開きます。
 
-<img width="400" alt="quick_start" src="quick_start.png">
+![image](https://github.com/user-attachments/assets/1a260a25-aa93-49b0-b3f8-8663f32569f7)
 
 KLiPをVS Codeの右サイドバーに移動することを強くお勧めします。これにより、KLiPを使用しながらファイルエクスプローラーに簡単にアクセスでき、サイドバーはキーボードショートカット（`cmd/ctrl + option/alt + B`）で簡単に切り替えられます。
 
-![](dnd.gif)
+![image](https://github.com/user-attachments/assets/443d74af-ff05-4b49-ad3f-139bcf49e92e)
 
 3. KLiPのセットアップウィザードに従ってモデルを設定します。
 
-![](setup_wizard.png)
+![image](https://github.com/user-attachments/assets/0f631b1c-8597-4dd1-a833-a55e38d00d5a)
 
 4. これでインターネットから切断し、KLiPを使用してAIコード開発の力を活用できます。
 
@@ -605,7 +602,7 @@ KLiPは一度にタスクを包括的に処理することはできませんが�
 
 KLiPの右下にある歯車アイコンをクリックすると、手動でconfig.jsonファイルを構築できます。
 
-<img width="486" alt="image" src="config.png">
+![image](https://github.com/user-attachments/assets/95b4af64-0deb-41b6-873f-7bff5321197e)
 
 ### LLMの設定
 
@@ -752,7 +749,7 @@ LLMの出力におけるランダム性と創造性を管理するために、LL
 
 KLiPのコードオートコンプリート機能を有効または無効にするには、VSCodeのステータスバーにあるKLiPボタンをクリックします。その後、ドロップダウンメニューから「オートコンプリートを有効にする」または「オートコンプリートを無効にする」を選択します。
 
-![](autocomplete.png)
+![image](https://github.com/user-attachments/assets/fc36ce99-5aae-41d3-a2bd-51286784df2c)
 
 ### コンテキストプロバイダー (Context Providers)
 
@@ -760,7 +757,7 @@ KLiPのコードオートコンプリート機能を有効または無効にす�
 
 例えば、新しいGitHub Issueに対処しているとします。「@issue」と入力し、関連するものを選択します。これにより、KLiPはそのIssueのタイトルと内容にアクセスできます。もしそのIssueが「readme.md」や「foobar.py」といったファイルに関連している場合、「@readme」と「@foobar」と入力してそれらを見つけて選択できます。その結果、これらの3つの「コンテキストアイテム」があなたの入力にシームレスに統合されます。
 
-<img width="449" alt="image" src="context.png">
+![image](https://github.com/user-attachments/assets/e37271d1-7d2e-420a-b2f2-39c6fde5b31e)
 
 #### ビルトインコンテキストプロバイダー
 
@@ -794,7 +791,7 @@ KLiPのコードオートコンプリート機能を有効または無効にす�
 
 `@diff`を使用して、現在のブランチで行われたすべての変更を参照します。これは、作業の要約やコミット前の一般的なレビューを依頼する際に便利です。
 
-![](diff.png)
+![image](https://github.com/user-attachments/assets/e523df8b-8cc7-4b70-a152-c2ffea3f1db4)
 
 ```json
 { "name": "diff" }
@@ -881,17 +878,17 @@ KLiPは、どのファイルをインデックスしないかを判断するた�
 
 単一のドキュメントサイトを追加するには、`@docs` コンテキストプロバイダーを使用することをお勧めします。ドロップダウンから「ドキュメントを追加」を選択し、サイトのルートURLと参照用のタイトルを入力します。インデックス作成には時間がかかる場合があります。
 
-![](docs.png)
+![image](https://github.com/user-attachments/assets/b5d5e3bc-f410-4789-ad14-b3d4acd3b94d)
 
 サイトがインデックスされると、`@docs` と入力し、ドロップダウンからドキュメントを選択すると、KLiPが自動的に類似性検索を使用してクエリに関連するセクションを見つけます。
 
-<img width="500" alt="image" src="docs2.png">
+![image](https://github.com/user-attachments/assets/6b8f1385-dbeb-4f3f-839a-ceb2706e34f9)
 
-![](docs3.png)
+![image](https://github.com/user-attachments/assets/b18dc848-a72e-4b4a-89ba-6d905cfdc073)
 
 使用したコンテキストをクリックすると、ソースドキュメントが表示されます。
 
-<img width="1065" alt="image" src="docs4.png">
+![image](https://github.com/user-attachments/assets/7c460fcb-3439-4ccd-99e5-3894989c1046)
 
 KLiPは、いくつかの一般的なドキュメントサイトも事前にインデックスします。これらのサイトの埋め込みは当社がホストし、最初のリクエスト後にローカルにダウンロードされます。それ以外のインデックス作成はすべてローカルで行われます。ファイアウォールで `krugle-klip.s3.ap-northeast-1.amazonaws.com` のドメインをホワイトリストに追加してください。
 
@@ -920,7 +917,7 @@ KLiPは、いくつかの一般的なドキュメントサイトも事前にイ�
 
 設定ファイルが更新されると、ドキュメントは自動的にインデックスされます。ただし、インデックス作成が無効になっている場合は除きます。手動でインデックスをトリガーするには、VSCodeのコマンドパネルで`Klip: Docs Index`コマンドを使用してください（`Shift + Cmd/Ctrl + P`を押します）。強制的にインデックスを作成するには、`Klip: Docs Force Re-Index`を使用します。これらのコマンドは、自動インデックス作成が無効になっていても機能します。
 
-<img width="560" alt="image" src="docs5.png">
+![image](https://github.com/user-attachments/assets/ca08c417-5aa7-4e38-b42e-6a2bd8176dd1)
 
 **動的生成サイトのクロール**
 
@@ -1070,7 +1067,7 @@ assignee = currentUser() AND resolution = Unresolved order by updated DESC
 
 スラッシュコマンドは、'/'と入力してドロップダウンから選択することでアクティブ化されるショートカットです。たとえば、組み込みの`/edit`スラッシュコマンドを使用すると、エディタに直接変更をストリーミングできます。
 
-<img width="451" alt="image" src="slash.png">
+![image](https://github.com/user-attachments/assets/4bad908e-4a39-4116-a11e-55483a657fe3)
 
 #### 組み込みスラッシュコマンド
 
@@ -1329,7 +1326,7 @@ customCommands=[{
 
 以下にサーバーURLとユーザートークンを入力して、自動同期を有効にしてください。
 
-<img width="451" alt="image" src="team.png">
+![image](https://github.com/user-attachments/assets/6c6b0ba4-9ced-46aa-bec5-a606d653de16)
 
 ---
 
@@ -1341,13 +1338,13 @@ customCommands=[{
 
 Krugle Enterpriseサーバーが認証を有効にしている場合、KLiPから「`無効な資格情報`」のエラーが表示されます。例：
 
-![](faq1.png)
+![image](https://github.com/user-attachments/assets/fbbc4555-811b-4d47-a840-8477c4159204)
 
 これは、あなたのKrugle Enterpriseの資格情報が正しくないことを意味します。KLiPのVSCode設定ページでユーザー名を確認し、パスワードを再入力してください。
 
 Krugle Enterpriseサーバーに認証が不要な場合は、ユーザー名のフィールドを空白のままにしてください。
 
-![](faq2.png)
+![image](https://github.com/user-attachments/assets/0ff08db3-34e9-4e5d-9a91-cdd7b77e395b)
 
 ### KLiPが文字化けしたテキストを出力し続ける理由
 
