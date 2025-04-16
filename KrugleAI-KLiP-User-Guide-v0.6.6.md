@@ -1,7 +1,10 @@
 # KrugleAI KLiP ユーザーガイド
 
 **バージョン**: v0.6.6-beta
-![image](https://github.com/user-attachments/assets/82c73e77-33f9-4832-88c9-444616f06295)
+
+<div align="center">
+<img width="500" alt="KLiP" src="https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/logo.png">
+</div>
 
 - [KrugleAI KLiP ユーザーガイド](#krugleai-klip-ユーザーガイド)
   - [はじめに](#はじめに)
