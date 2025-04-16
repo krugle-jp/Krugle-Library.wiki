@@ -11,6 +11,10 @@ KLiP v0.6.6 [ユーザガイド](https://github.com/krugle-jp/Krugle-Library/blo
 Shasta v0.6.6 [デプロイメントガイド](https://github.com/krugle-jp/Krugle-Library/blob/main/Shasta/deployment_guide_ja.md)
 
 
+Krugle Searchを応用したリファクタリング演習教材　[PDF](https://github.com/krugle-jp/Krugle-Library/blob/main/Krugle-RefactoringHandsOn-v1.1.pdf)
+
+
+
 
 
 ©2025 Krugle Inc. All rights reserved.
