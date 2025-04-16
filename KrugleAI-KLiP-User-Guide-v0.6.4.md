@@ -238,6 +238,29 @@ KLiPは最新のインターネットデータを使用して質問に回答し�
 ![](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/web_search.gif)
 
 config.jsonに、以下の例のようにスラッシュコマンド web を追加してください。無料のAPIキーは[serper.dev](https://serper.dev/)から取得できます。
+'''json
+{
+  ...
+
+  "slashCommands": [
+    {
+      "name": "web",
+      "description": "Web-enabled assistant bot that searches the internet to inform its responses.",
+      "params": {
+        "provider": "serper.dev",
+        "type": "google",
+        "api_key": "YOUR_SERPER_DEV_API_KEY",
+        "country": "Japan",
+        "language": "Japanese"
+      }
+    }
+  ]
+
+  ...
+}
+'''
+
+
 
 ### クイックレンズツール (Quick Lens Tools)(🚧 実験的)
 
