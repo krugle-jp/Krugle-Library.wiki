@@ -245,14 +245,33 @@ Krugleサービスを開始できます。
 % sudo systemctl start krugle
 ```
 
-* バージョンアップで一時退避データがある場合
+*** バージョンアップで一時退避データがある場合**
  install.shの正常終了後、以下の手順にて以前のデータを回復してください。
 ```shell
 % cp -r /data/krugle-backup/data /opt/krugle/scmi/
 % cp /data/krugle-backup/ldap* /opt/krugle/scmi/filesystem-scmi/
 % sudo systemctl restart krugle
+% sudo systemctl restart shasta
+% sudo shasta init
 ```
 
+```
+Do you want to perform an offline installation of LLM models?
+(Offline installation requires LLM data to be pre-downloaded and extracted to the shasta installation root directory)
+Enter Y for offline installation, or any other key for online installation:
+```
+デフォルトのオンラインインストールを選択：（無回答でEnter）
+
+```
+Please choose an LLM to install:
+
+A) ✨🥇 [KrugleAI Code 15B + KrugleAI Text Embedding] - SIZE: 10.15 GB RAM/VRAM: 15+ GB
+B) [KrugleAI Code 10B + KrugleAI Text Embedding] - SIZE: 8.85 GB RAM/VRAM: 15+ GB
+C) [KrugleAI Code 35B + KrugleAI Text Embedding] - SIZE: 23.15 GB RAM/VRAM: 48+ GB
+
+Enter your choice:
+```
+新たにインストールするLLMのモデルを選択：　デフォルトの`A`を選択
 
 ---
 
