@@ -133,7 +133,7 @@ RHEL/CentOSの場合:
 
 ---
 
-### バージョンアップの場合
+### バージョンアップの場合　①
 
 インストール開始前に以下の手順で旧バージョンのアンインストールをしてください。
 
@@ -237,24 +237,29 @@ ufw設定の確認　(デフォルト：a)
 
 Krugleサービスは`/opt/krugle`にインストールされ、Krugleデータは`/data/krugle`に配置されます。
 
-1. **Krugleの起動**
-
-Krugleサービスを開始できます。
+**Krugleの起動**
 
 ```shell
 % sudo systemctl start krugle
 ```
 
-*** バージョンアップで一時退避データがある場合**
+### バージョンアップの場合　②
  install.shの正常終了後、以下の手順にて以前のデータを回復してください。
+
+1. アップデート作業前に一時退避したデータファイルの再配置
 ```shell
 % cp -r /data/krugle-backup/data /opt/krugle/scmi/
 % cp /data/krugle-backup/ldap* /opt/krugle/scmi/filesystem-scmi/
+```
+2. Krugleサービスの再起動
+```shell
 % sudo systemctl restart krugle
 % sudo systemctl restart shasta
+```
+3. shastaへの最新15Bモデルをインストール
+```shell
 % sudo shasta init
 ```
-
 ```
 Do you want to perform an offline installation of LLM models?
 (Offline installation requires LLM data to be pre-downloaded and extracted to the shasta installation root directory)
