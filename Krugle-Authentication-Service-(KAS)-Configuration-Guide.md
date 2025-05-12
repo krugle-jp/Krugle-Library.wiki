@@ -108,8 +108,8 @@ ldapAllowMultipleOus=false
 ldapSsl=false
 ldapUserNameFormat=cn={0}
 ```
- 注）ldapManagerDn/Passwordには、ドメインユーザ参照権限のある一般ユーザIDをご指定ください。
- 注）多階層のOUにユーザーが存在する場合、'ldapAllowMultipleOus' を 'true'に変更してください。
+*  注1）ldapManagerDn/Passwordには、ドメインユーザ参照権限のある一般ユーザIDをご指定ください。
+*  注2）多階層のOUにユーザーが存在する場合、'ldapAllowMultipleOus' を 'true'に変更してください。
 
 5. KrugleAI-Webで使用するユーザーを設定
 ```shell
