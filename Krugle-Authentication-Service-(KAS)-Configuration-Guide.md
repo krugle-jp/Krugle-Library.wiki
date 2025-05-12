@@ -104,7 +104,7 @@ ldapMailAttributeName=mail
 ldapManagerDn=CN=admin,DC=krugle,DC=com
 ldapManagerPassword=YOUR_ADMIN_PASSWORD
 ldapAuthenticationTypes=SIMPLE
-ldapAllowMultipleOus=false
+ldapAllowMultipleOus=false   ##多階層OUにユーザーが存在する場合は'true'に変更
 ldapSsl=false
 ldapUserNameFormat=cn={0}
 ```
@@ -169,9 +169,11 @@ Krugle Search (k7)にアクセスすると、以下のログイン画面が出�
 <img width="618" alt="image" src="https://github.com/user-attachments/assets/e318a025-a2dc-442c-9138-4214a59a6ec1" />
 
 
-## 注意事項
-KASサービスを停止する場合、以下の手順となります。
+## 注意事項: KASサービスを停止する場合の手順
 1. 管理画面からKASサービスを停止
 2. /opt/krugle/ai-web/settings_live.py のKE_USERNAME/KE_PASSWORDの設定内容を削除
 3. KLiPで設定されたKlip:Krugle Enterprise Usernameの設定内容を削除
 4. Krugleサービスの再起動 'systemctl restart krugle'
+
+
+
