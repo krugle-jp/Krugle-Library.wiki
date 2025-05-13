@@ -1,6 +1,6 @@
 Welcome to the Krugle-Library wiki!
 
-2025/5/14付で以下のバージョンがリリースされました
+2025/5/14付で以下のバージョンをリリースいたしました。
 * AIOインストーラー v0.7.0
 * KLiP v0.7.0
 * Shasta v0.7.0
