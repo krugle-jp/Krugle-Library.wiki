@@ -1,10 +1,10 @@
-# KrugleAI Shasta Deployment Guide
-**バージョン**: v0.6.6-beta
+# KrugleAI Shasta デプロイメントガイド
 
-- [KrugleAI Shasta  Deployment Guide](#krugleai-shasta- Deployment Guide)
+**バージョン**: v0.7.1-beta
+
+- [KrugleAI Shasta デプロイメントガイド](#krugleai-shasta-デプロイメントガイド)
 - [macOS](#macos)
   - [前提条件](#前提条件)
-    - [最小ハードウェア仕様](#最小ハードウェア仕様)
   - [インストール](#インストール)
     - [ステップ1: 設定](#ステップ1-設定)
     - [ステップ2: 初期化](#ステップ2-初期化)
@@ -16,7 +16,6 @@
     - [Shastaを停止](#shastaを停止)
 - [Windows](#windows)
   - [前提条件](#前提条件-1)
-    - [最小ハードウェア仕様](#最小ハードウェア仕様-1)
   - [インストール](#インストール-1)
     - [ステップ1: 設定](#ステップ1-設定-1)
     - [ステップ2: 初期化](#ステップ2-初期化-1)
@@ -28,7 +27,6 @@
     - [Shastaを停止](#shastaを停止-1)
 - [Linux](#linux)
   - [前提条件](#前提条件-2)
-    - [最小ハードウェア仕様](#最小ハードウェア仕様-2)
   - [インストール](#インストール-2)
     - [ステップ1: 設定](#ステップ1-設定-2)
     - [ステップ2: インストール](#ステップ2-インストール)
@@ -38,6 +36,7 @@
   - [その他](#その他-2)
     - [ロギング](#ロギング-2)
     - [Shastaを停止](#shastaを停止-2)
+  - [モデルの重みを手動でダウンロードする方法](#モデルの重みを手動でダウンロードする方法)
 
 KrugleAI Shastaは、高速かつ高パフォーマンスを実現する次世代のLLM推論サービスです。CPUとGPUリソースを自動的にバランスさせ、KrugleAI Code LLMsとのシームレスな体験を提供します。
 
@@ -45,14 +44,19 @@ KrugleAI Shastaは、高速かつ高パフォーマンスを実現する次世�
 
 ## 前提条件
 
-### 最小ハードウェア仕様
+35Bモデルの最小ハードウェア仕様
 
-- CPU: 8コア
+- GPU: Apple Silicon M2 Pro以上
+- RAM: 64 GB
+- HDD/SSD: 40 GB以上の空き容量
+
+その他のモデルの最小ハードウェア仕様
+
+- GPU: Apple Silicon M1以上
 - RAM: 16 GB
-- HDD/SSD: 空き容量10 GB以上
-- GPU（オプション）: Apple Silicon M1+
+- HDD/SSD: 10 GB以上の空き容量
 
-プラットフォーム: darwin-x64, darwin-arm64
+プラットフォーム: darwin-arm64
 
 ## インストール
 
@@ -60,11 +64,13 @@ KrugleAI Shastaは、高速かつ高パフォーマンスを実現する次世�
 
 Shastaをダウンロードし、パッケージをMacの任意の場所に解凍します（例: `~/Documents/shasta-darwin`）。
 
-`~/Documents/shasta-darwin/shasta.conf`を編集し、`https://localhost/know-api`中の`localhost`をAIOサーバのアドレスに書き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
+オプションでモデルデータアーカイブをダウンロードし、Shastaインストーラーのルートディレクトリ（例: `/Documents/shasta-darwin/.models`）に解凍して配置することができます。
+
+`~/Documents/shasta-darwin/shasta.conf`を編集し、`YOUR_KE_API_URL`をKrugle Enterprise APIのURL（例: `https://192.168.1.100/know-api`）に置き換えてファイルを保存してください。Krugle Enterpriseサーバーで認証が有効になっている場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適切に置き換えてください。
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
-https://localhost/know-api
+YOUR_KE_API_URL
 YOUR_KE_USERNAME
 YOUR_KE_PASSWORD
 ```
@@ -76,14 +82,14 @@ cd ~/Documents/shasta-darwin
 ./shasta init
 ```
 
-モデルの選択を求められます。最新のモデル `KrugleAI Code 10B` を選択することをお勧めします。このモデルはパフォーマンスが向上しており、コード移行などの専門的なタスクに調整されています。
+モデルを選択するように求められます。関数呼び出しとMCPツールのサポートを備えた最新モデルである`KrugleAI Code 15B`を選択することをお勧めします。
 
 ```text
 Please choose an LLM to install:
 
-A) [KrugleAI Code 7B & KrugleAI Code Base 1.5B] - SIZE: 5.8 GB RAM/VRAM: 15+ GB
-B) ✨🥇 [KrugleAI Code 10B] - SIZE: 8.7 GB RAM/VRAM: 15+ GB
-C) [ALL] SIZE: 14.5 GB RAM/VRAM: 15+ GB
+A) ✨🥇 [KrugleAI Code 15B + KrugleAI Text Embedding] - SIZE: 10.15 GB RAM/VRAM: 15+ GB
+B) [KrugleAI Code 10B + KrugleAI Text Embedding] - SIZE: 8.85 GB RAM/VRAM: 15+ GB
+C) [KrugleAI Code 35B + KrugleAI Text Embedding] - SIZE: 23.15 GB RAM/VRAM: 48+ GB
 
 Enter your choice: 
 ```
@@ -102,6 +108,7 @@ Enter your choice:
 cd ~/Documents/shasta-darwin
 ./stop.sh
 rm -rf ~/Documents/shasta-darwin
+rm -rf ~/.shasta
 ```
 
 ## アップグレード
@@ -127,7 +134,15 @@ cd ~/Documents/shasta-darwin
 
 ## 前提条件
 
-### 最小ハードウェア仕様
+35Bモデルの最小ハードウェア要件
+
+- CPU: 12コア
+- RAM: 64 GB
+- HDD/SSD: 空き容量40 GB以上
+- GPU（オプション）: CUDA v11+をサポートするNVIDIA GPUで、VRAMが48 GB以上。AMD GPUの場合は追加のドライバーのダウンロードとインストールが必要です。
+
+
+その他のモデルの最小ハードウェア要件
 
 - CPU: 8コア
 - RAM: 16 GB
@@ -150,11 +165,13 @@ Windows 11 24H2以降では、WMICがインストールされていることを�
 
 Shastaをダウンロードし、アーカイブの名前を`shasta-win.zip`に変更します。パッケージをWindowsの任意の場所に解凍します（例: `c:\shasta-win`）。
 
-`c:\shasta-win\shasta.conf`を編集し、`https://localhost/know-api`中の`localhost`をAIOサーバのアドレスに書き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
+オプションでモデルデータアーカイブをダウンロードし、Shastaインストーラーのルートディレクトリ（例: `c:\shasta-linux\.models`）に解凍して配置することができます。
+
+`c:\shasta-win\shasta.conf`を編集し、`YOUR_KE_HOST`をKrugle Enterpriseサーバーのホスト名に置き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
-https://localhost/know-api
+YOUR_KE_API_URL
 YOUR_KE_USERNAME
 YOUR_KE_PASSWORD
 ```
@@ -166,14 +183,14 @@ cd c:\shasta-win\
 .\shasta.exe init
 ```
 
-モデルの選択を求められます。最新のモデル `KrugleAI Code 10B` を選択することをお勧めします。このモデルはパフォーマンスが向上しており、コード移行などの専門的なタスクに調整されています。
+モデルを選択するように求められます。関数呼び出しとMCPツールのサポートを備えた最新モデルである`KrugleAI Code 15B`を選択することをお勧めします。
 
 ```text
 Please choose an LLM to install:
 
-A) [KrugleAI Code 7B & KrugleAI Code Base 1.5B] - SIZE: 5.8 GB RAM/VRAM: 15+ GB
-B) ✨🥇 [KrugleAI Code 10B] - SIZE: 8.7 GB RAM/VRAM: 15+ GB
-C) [ALL] SIZE: 14.5 GB RAM/VRAM: 15+ GB
+A) ✨🥇 [KrugleAI Code 15B + KrugleAI Text Embedding] - SIZE: 10.15 GB RAM/VRAM: 15+ GB
+B) [KrugleAI Code 10B + KrugleAI Text Embedding] - SIZE: 8.85 GB RAM/VRAM: 15+ GB
+C) [KrugleAI Code 35B + KrugleAI Text Embedding] - SIZE: 23.15 GB RAM/VRAM: 48+ GB
 
 Enter your choice: 
 ```
@@ -219,8 +236,15 @@ cd c:\shasta-win\
 
 ## 前提条件
 
-### 最小ハードウェア仕様
+35Bモデルの最小ハードウェア要件
 
+- CPU: 12コア
+- RAM: 64 GB
+- HDD/SSD: 空き容量40 GB以上
+- GPU（オプション）: CUDA v11+をサポートするNVIDIA GPUで、VRAMが48 GB以上。AMD GPUの場合は追加のドライバーのダウンロードとインストールが必要です。
+
+
+その他のモデルの最小ハードウェア要件
 - CPU: 8コア
 - RAM: 16 GB
 - HDD/SSD: 空き容量10 GB以上
@@ -232,13 +256,15 @@ cd c:\shasta-win\
 
 ### ステップ1: 設定
 
-Shastaをダウンロードし、パッケージをマシンの任意の場所に解凍します（例: `/opt/shasta-0.6.0`）。
-`https://localhost/know-api`中の`localhost`をAIOサーバのアドレスに書き換えてください。
-認証が有効な場合は、`/opt/shasta-0.6.0/shasta.conf`を編集し、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`を適宜置き換えます。
+Shastaをダウンロードし、パッケージをマシンの任意の場所に解凍します（例: `/opt/shasta-linux`）。
+
+オプションでモデルデータアーカイブをダウンロードし、Shastaインストーラーのルートディレクトリ（例: `/opt/shasta-linux/.models`）に解凍して配置することができます。
+
+認証が有効な場合は、`/opt/shasta-linux/shasta.conf`を編集し、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`を適宜置き換えます。
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
-https://localhost/know-api
+YOUR_KE_API_URL
 YOUR_KE_USERNAME
 YOUR_KE_PASSWORD
 ```
@@ -248,14 +274,14 @@ YOUR_KE_PASSWORD
 > 注意: インストールスクリプトはsudo権限が必要です。ルートユーザーとして実行する必要があります。
 
 ```shell
-cd /opt/shasta-0.6.0
+cd /opt/shasta-linux
 sudo bash ./install.sh
 ```
 
-`Enter your Krugle Enterprise API URL:`という設問には、Krugle EnterpriseサーバーのURL 'https://(aio)/know-api/' を指定してください。
+「Krugle Enterpriseサーバーホスト」を入力するように求められます。Krugle EnterpriseサーバーのIPアドレスまたはドメイン名を提供してください。
 
 ```text
-Enter your Krugle Enterprise API URL: 
+Krugle Enterpriseサーバーホストを入力してください: 
 ```
 
 モデルの選択を求められます。最新のモデル `KrugleAI Code 10B` を選択することをお勧めします。このモデルはパフォーマンスが向上しており、コード移行などの専門的なタスクに調整されています。
@@ -281,9 +307,9 @@ sudo systemctl start shasta
 ## アンインストール
 
 ```shell
-cd /opt/shasta-0.6.0
+cd /opt/shasta-linux
 sudo bash ./uninstall.sh
-sudo rm -rf /opt/shasta-0.6.0
+sudo rm -rf /opt/shasta-linux
 sudo rm -rf ~/.shasta
 ```
 
@@ -302,6 +328,79 @@ sudo rm -rf ~/.shasta
 ```shell
 sudo systemctl stop shasta
 ```
+
+---
+
+## モデルの重みを手動でダウンロードする方法
+
+ダウンロード可能なモデル：
+
+- KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M
+- KrugleAI-Code-35B-Chat-V1.0-GGUF.Q5_K_M
+- KrugleAI-text-embedding-V1.0-GGUF.Q8_0
+
+1. Shastaインストーラーディレクトリに移動します。例：
+
+   - **Linux**: `/root/shasta-linux`  
+   - **macOS**: `~/Documents/shasta-darwin`  
+   - **Windows**: `C:\shasta-win\`
+
+2. まだインストールしていない場合は、Git LFSをインストールします：
+
+```shell
+apt-get install git-lfs
+# git-lfsがインストールされていることを確認してください (https://git-lfs.com)
+git lfs install
+```
+
+3. LLM重みファイル（例：KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M）をダウンロードします。
+
+認証情報を求められたら、以下を使用してください：
+
+- **ユーザー名**: krugleclient
+- **パスワード**: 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
+
+```shell
+# $SHASTA_INSTALLER_HOME は、shasta コマンドが存在するディレクトリです
+
+cd $SHASTA_INSTALLER_HOME
+mkdir .models
+cd .models
+```
+
+以下のコマンド形式でモデルをクローンしてください：`git clone $HF_MODEL_URL $krugle_MODEL_FULL_NAME`
+
+例: [KrugleAI Code 15B + KrugleAI Text Embedding]
+
+> 警告： フォルダ名にある`krugle_`プレフィックスに注意してください：`krugle_KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M`
+
+```shell
+git clone https://huggingface.co/krugle/KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M krugle_KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M
+git clone https://huggingface.co/krugle/KrugleAI-text-embedding-V1.0-GGUF.Q8_0 krugle_KrugleAI-text-embedding-V1.0-GGUF.Q8_0
+```
+
+4. モデルをロードする
+
+以下のコマンドを実行します：
+
+```shell
+# Linuxの場合
+shasta init
+
+# macOSの場合
+./shasta init
+
+# Windowsの場合
+.\shasta.exe init
+```
+
+以下のメッセージが表示されたら：
+
+```text
+Enter Y for offline installation, or any other key for online installation
+```
+
+`Y`と入力してください。
 
 ---
 
