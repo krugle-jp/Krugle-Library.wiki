@@ -138,9 +138,11 @@ RHEL/CentOSの場合:
 
 インストール開始前に以下の手順で旧バージョンのアンインストールをしてください。
 
-1. 管理画面のプロジェクト一覧画面から'Mass Export'でクロール設定のバックアップを取得
+1. Krugle認証サービス（KAS)が設定されている場合、管理画面の「設定」ー「認証」から認証方式を「なし（認証不要」に変更
 
-2. '/opt/krugle/scmi/data/’以下のファイルを一時退避　（*install.shの正常終了後に手動でのデータ回復手順がありますのでご注意ください。)
+2. 管理画面のプロジェクト一覧画面から'Mass Export'でクロール設定のバックアップを取得
+
+3. '/opt/krugle/scmi/data/’以下のファイルを一時退避　（*install.shの正常終了後に手動でのデータ回復手順がありますのでご注意ください。)
 
 ```shell
 % mkdir /data/krugle-backup/
@@ -148,12 +150,12 @@ RHEL/CentOSの場合:
 % cp /opt/krugle/scmi/filesystem-scmi/ldap* /data/krugle-backup/
 ```
 
-3. 旧バージョンのインストーラーを削除
+4. 旧バージョンのインストーラーを削除
 ```shell
 % rm -rf /root/krugle-aio-installer/
 ```
 
-4. Krugleサービスの停止
+5. Krugleサービスの停止
 ```shell
 % sudo systemctl stop krugle
 % sudo systemctl stop shasta
@@ -252,6 +254,7 @@ Krugleサービスは`/opt/krugle`にインストールされ、Krugleデータ�
 % cp -r /data/krugle-backup/data /opt/krugle/scmi/
 % cp /data/krugle-backup/ldap* /opt/krugle/scmi/filesystem-scmi/
 ```
+注意）アップデートに伴い、認証サービス（KAS)の設定は無効化されています。
 2. Krugleサービスの再起動
 ```shell
 % sudo systemctl restart krugle
@@ -278,6 +281,9 @@ C) [KrugleAI Code 35B + KrugleAI Text Embedding] - SIZE: 23.15 GB RAM/VRAM: 48+ 
 Enter your choice:
 ```
 新たにインストールするLLMのモデルを選択：　デフォルトの`A`を選択
+
+4. Krugle認証サービス（KAS)が必要な場合、KAS設定ガイドに従って管理画面からの有効化ならびにshastaの設定ファイルを更新
+https://github.com/krugle-jp/Krugle-Library/wiki/Krugle-Authentication-Service-(KAS)-Configuration-Guide
 
 ---
 
