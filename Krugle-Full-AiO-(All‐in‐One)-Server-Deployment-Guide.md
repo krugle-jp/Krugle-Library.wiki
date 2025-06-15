@@ -1,4 +1,4 @@
-# Krugle Full AiO (All-in-One) サーバー展開ガイド
+# Krugle Full AiO (All-in-One) Server Deployment Guide
 
 バージョン:
 
