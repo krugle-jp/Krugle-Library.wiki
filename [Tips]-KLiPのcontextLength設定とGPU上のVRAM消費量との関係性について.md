@@ -6,14 +6,16 @@ KLiPで設定されたcontextLengthパラメータの設定値に応じて、sha
 応じて、サーバ上の有限資源であるVRAMを占有的にアロケートします。
  
 参考値として以下のようなアロケート量となります。
+
 【15Bモデル使用時の参考値】
-　　contextLength:   8192    →  VRAM：約12GB
-　　contextLength: 16384    → VRAM：約15GB
-　　contextLength: 32768　→ VRAM：約20GB
+* 　　contextLength:   8192    →  VRAM：約12GB
+* 　　contextLength: 16384    → VRAM：約15GB
+* 　　contextLength: 32768　→ VRAM：約20GB
+
 
 このVRAMアロケート量が稼働環境のGPUが持つサイズを超えた場合、CPUとのハイブリッドモードへの切り替えが発生し、その結果として処理速度と回答までの所要時間に大幅な劣化が発生することになりますので、contextLengthの設定には十分な注意が必要です。
  
-
+---
 - VRAM消費量はshasta psコマンドの「SIZE」項でご確認いただけます。
 ![image](https://github.com/user-attachments/assets/012b8185-5cde-493c-90bb-e5daad37be00)
 
