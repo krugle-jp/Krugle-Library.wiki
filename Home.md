@@ -1,1 +1,7 @@
-Welcome to the Krugle-Library wiki!
+
+2025.06.17
+- [重要]　新バージョンv0.7.1リリースについての最新情報 を公開しました
+- [Tips]　KLiPのcontextLength設定とGPU上のVRAM消費量との関係性について　を公開しました
+
+---
+
