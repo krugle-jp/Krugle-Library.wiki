@@ -3,7 +3,7 @@ Krugle AIOサーバ　v0.7.1 [デプロイメントガイド](https://github.com
 ユーザ認証サービス　KAS(Krugle Authentication Service) [設定ガイド](https://github.com/krugle-jp/Krugle-Library/wiki/Krugle-Authentication-Service-(KAS)-Configuration-Guide)
 
 ---
-Shasta v0.7.0 [デプロイメントガイド](https://github.com/krugle-jp/Krugle-Library/blob/main/Shasta-070/deployment_guide_ja.md)
+Shasta v0.7.0 [デプロイメントガイド](https://github.com/krugle-jp/Krugle-Library/blob/main/Shasta/deployment_guide_ja.md)
 
 ---
 KLiP v0.7.1 [デプロイメントガイド](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/deployment_guide_ja.md)
