@@ -126,7 +126,7 @@ schema: v1
 
 
 3. VScodeを起動してKLiPにログイン
-4. config.yaml中のパラメータを修正（各モデルのAPIベースURLなど）
+4. config.yaml中のパラメータを修正（各モデルのapiBase URLなど）
 
 
 お手数をおかけしますが、よろしくお願いいたします。
