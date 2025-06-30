@@ -10,4 +10,5 @@ KLiP v0.7.1 [デプロイメントガイド](https://github.com/krugle-jp/Krugle
 
 KLiP v0.7.1 [ユーザガイド](https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/user_guide_ja.md)
 
-
+---
+Krugle Search  リファクタリング演習 [ハンズオン教材](https://github.com/krugle-jp/Krugle-Library/blob/main/Krugle-RefactoringHandsOn-v1.1.pdf)
