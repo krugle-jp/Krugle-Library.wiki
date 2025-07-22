@@ -21,6 +21,7 @@
     - [カスタマー登録](#カスタマー登録)
     - [ライセンス登録](#ライセンス登録)
     - [ライセンス確認](#ライセンス確認)
+    - [AI-WebによるJob実行用Shastaの設定](#AI-WebによるJob実行用Shastaの設定)
   - [補足](#補足)
   - [アンインストール](#アンインストール)
   - [サービス管理](#サービス管理)
@@ -329,12 +330,28 @@ https://github.com/krugle-jp/Krugle-Library/wiki/Krugle-Authentication-Service-(
 3. 表示されいるライセンスの内容をご確認ください
 
 
+***
+
+### AI-WebによるJob実行用Shastaの設定
+
+　※この手順はAiOサーバ上で稼働するShastaを使用する場合には必要ありません。
+
+AI-Webが使用するshastaをAiOサーバ以外の環境で稼働させる場合にのみ、以下の手順でshastaのURLを指定する必要があります。
+```shell
+% sudo cd /opt/krugle
+% sudo vi .env
+```
+
+この.envファイル中のKrugleAI Coreに関する記載を任意の内容に変更してください。
+```
+AI_BASE_URL=http://30.20.55.1: 5668
+MODEL_TYPE=krugle-code-15b-chat
+```
 
 ***
 
-
-
 ## 補足
+
 
 `※ 以下の操作は任意であり、インストールには必須ではありません。`
 
