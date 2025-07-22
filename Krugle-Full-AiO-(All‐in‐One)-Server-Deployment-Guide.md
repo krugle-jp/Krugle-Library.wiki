@@ -247,6 +247,8 @@ Krugleサービスは`/opt/krugle`にインストールされ、Krugleデータ�
 % sudo systemctl start krugle
 ```
 
+***
+
 ### バージョンアップの場合ーインストール後
  install.shの正常終了後、以下の手順にて以前のデータを回復してください。
 
@@ -286,7 +288,7 @@ Enter your choice:
 4. Krugle認証サービス（KAS)が必要な場合、KAS設定ガイドに従って管理画面からの有効化ならびにshastaの設定ファイルを更新
 https://github.com/krugle-jp/Krugle-Library/wiki/Krugle-Authentication-Service-(KAS)-Configuration-Guide
 
----
+***
 
 ### カスタマー登録
 　`※このステップは初期構築時のみ必要です。バージョンアップの際にはスキップしてください。`
@@ -346,6 +348,10 @@ AI-Webが使用するshastaをAiOサーバ以外の環境で稼働させる場�
 ```
 AI_BASE_URL=http://30.20.55.1: 5668
 MODEL_TYPE=krugle-code-15b-chat
+```
+変更後、Krugleのサービスを再起動してください。
+```shell
+% sudo systemctl restart krugle
 ```
 
 ***
