@@ -2,8 +2,8 @@
 
 バージョン:
 
-- Krugle Enterprise Search: 6.2.8
-- KrugleAI: 0.7.1
+- Krugle Enterprise Search: 6.2.9
+- KrugleAI: 0.7.3
 
 ---
 
