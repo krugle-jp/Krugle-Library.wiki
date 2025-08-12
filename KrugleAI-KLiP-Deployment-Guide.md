@@ -1,6 +1,6 @@
 # KrugleAI KLiP デプロイメントガイド
 
-**バージョン**: v0.7.1-beta
+**バージョン**: v0.7.3-beta
 
 <div align="center">
 <img width="500" alt="KLiP" src="https://github.com/krugle-jp/Krugle-Library/blob/main/KLiP/logo.png">
