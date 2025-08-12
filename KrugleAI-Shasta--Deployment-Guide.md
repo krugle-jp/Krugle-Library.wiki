@@ -1,6 +1,6 @@
 # KrugleAI Shasta デプロイメントガイド
 
-**バージョン**: v0.7.1-beta
+**バージョン**: v0.7.0-beta
 
 - [KrugleAI Shasta デプロイメントガイド](#krugleai-shasta-デプロイメントガイド)
 - [macOS](#macos)
