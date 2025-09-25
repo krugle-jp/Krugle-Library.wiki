@@ -1,6 +1,6 @@
 2025.09.25
 
-[リリースノート] [KLiP v0.7.5](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5D--Krugle-AIO%E3%82%B5%E3%83%BC%E3%83%90---KLiP-v0.7.3)を公開しました。
+[リリースノート] [KLiP v0.7.5](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5D--KLiP-v0.7.5)を公開しました。
 
 2025.08.13
 - [リリースノート] [Krugle AiOサーバ/KLiP v0.7.3](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5D--Krugle-AIO%E3%82%B5%E3%83%BC%E3%83%90---KLiP-v0.7.3)を公開しました。
