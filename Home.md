@@ -1,5 +1,13 @@
-2025.10.16
 
+
+
+
+2025.12.07
+[リリースノート] [Krugle AiOサーバ v0.7.7](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5D-Krugle-AIO%E3%82%B5%E3%83%BC%E3%83%90-KLiP-v0.7.7)を公開しました。
+
+
+
+2025.10.16
 [ユーザーガイド] [KrugleAI Web User Guide](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleAI-Web-User-Guide)を公開しました。
 
 2025.09.25
