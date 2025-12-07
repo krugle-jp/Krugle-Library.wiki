@@ -16,7 +16,7 @@ AIOサーバ v0.7.7のインストールメディアは弊社ダウンロード�
 ## Krugle Search / KrugleKnow サービス
 v6.2.10
 
-* ### fix: 検索結果をエクスポートする際の文字化け問題を修正しました。
+* #### fix: 検索結果をエクスポートする際の文字化け問題を修正しました。
 
 
 
@@ -27,17 +27,17 @@ v6.2.10
 ## KrugleAI Web - AI Core
 v0.7.7-alpha
 
-* ### fix: アプリプロンプトの 1024 文字制限を削除しました。
+* #### fix: アプリプロンプトの 1024 文字制限を削除しました。
 
-* ### feat: I18N サポート追加により日本語化しました。
-<img width="179" height="203" alt="image" src="https://github.com/user-attachments/assets/92dc6e70-ac07-482a-bcbb-2c7a48c64053" />
-
-
-* ### feat: 定義された AI ジョブの詳細を確認できるようになりました。
-<img width="713" height="866" alt="image" src="https://github.com/user-attachments/assets/bbd1306d-0063-4b2e-99a9-60f6aab7abc6" />
+* #### feat: I18N サポート追加により日本語化しました。
+<img width="90" height="102" alt="image" src="https://github.com/user-attachments/assets/92dc6e70-ac07-482a-bcbb-2c7a48c64053" />
 
 
-* ### feat: ホワイトリストとブラックリストフィルターにファイルパスパターンが新たに追加されました。
+* #### feat: 定義された AI ジョブの詳細を確認できるようになりました。
+<img width="367" height="433" alt="image" src="https://github.com/user-attachments/assets/bbd1306d-0063-4b2e-99a9-60f6aab7abc6" />
+
+
+* #### feat: ホワイトリストとブラックリストフィルターにファイルパスパターンが新たに追加されました。
 
    - ディレクトリを指定する場合、末尾に「/」を指定してください。　(例：src/main/, /test/, target/)
 
@@ -75,7 +75,7 @@ v0.7.7-alpha
             - パスに /generated/ を含むすべてのファイル
 
 
-* ### feat: Apps内のプロンプトから、外部の Krugle ファイルを参照できるようになりました。
+* #### feat: Apps内のプロンプトから、外部の Krugle ファイルを参照できるようになりました。
 
 
       使用例
