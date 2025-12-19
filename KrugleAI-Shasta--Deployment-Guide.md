@@ -358,7 +358,7 @@ git lfs install
 認証情報を求められたら、以下を使用してください：
 
 - **ユーザー名**: krugleclient
-- **パスワード**: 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
+- **パスワード**: [Kruglet担当者にお問い合わせください]
 
 ```shell
 # $SHASTA_INSTALLER_HOME は、shasta コマンドが存在するディレクトリです
