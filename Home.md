@@ -1,3 +1,7 @@
+## 2026.02.05
+
+### [Tips] [Shastaのインストール並びに初期化手順の変更について] (https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D--Shasta%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%80%81%E5%88%9D%E6%9C%9F%E5%8C%96%E6%89%8B%E9%A0%86%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を公開しました。
+
 
 ## 2026.01.26
 
