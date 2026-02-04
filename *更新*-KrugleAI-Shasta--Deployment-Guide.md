@@ -64,9 +64,12 @@ KrugleAI Shastaは、高速かつ高パフォーマンスを実現する次世�
 
 Shastaをダウンロードし、パッケージをMacの任意の場所に解凍します（例: `~/Documents/shasta-darwin`）。
 
-オプションでモデルデータアーカイブをダウンロードし、Shastaインストーラーのルートディレクトリ（例: `/Documents/shasta-darwin/.models`）に解凍して配置することができます。
 
-`~/Documents/shasta-darwin/shasta.conf`を編集し、`YOUR_KE_API_URL`をKrugle Enterprise APIのURL（例: `https://192.168.1.100/know-api`）に置き換えてファイルを保存してください。Krugle Enterpriseサーバーで認証が有効になっている場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適切に置き換えてください。
+`/shasta-darwin/shasta.conf`を編集します。
+* **`hf_`から始まるアクセストークンを最新の内容に変更**　← お手数ですがKrugleの担当エンジニアにご確認ください
+* `YOUR_KE_HOST`をKrugle Enterpriseサーバーのホスト名に変更
+* KAS認証が有効な環境では、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も変更
+
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
@@ -163,11 +166,14 @@ Windows 11 24H2以降では、WMICがインストールされていることを�
 
 ### ステップ1: 設定
 
-Shastaをダウンロードし、アーカイブの名前を`shasta-win.zip`に変更します。パッケージをWindowsの任意の場所に解凍します（例: `c:\shasta-win`）。
+Shastaをダウンロードし、アーカイブの名前を`shasta-win.zip`に変更して任意のフォルダで解凍します。（例: `c:\shasta-win`）。
 
-オプションでモデルデータアーカイブをダウンロードし、Shastaインストーラーのルートディレクトリ（例: `c:\shasta-linux\.models`）に解凍して配置することができます。
+`\shasta-win\shasta.conf`を編集します。
+* **`hf_`から始まるアクセストークンを最新の内容に変更**　← お手数ですがKrugleの担当エンジニアにご確認ください
+* `YOUR_KE_HOST`をKrugle Enterpriseサーバーのホスト名に変更
+* KAS認証が有効な環境では、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も変更
 
-`c:\shasta-win\shasta.conf`を編集し、`YOUR_KE_HOST`をKrugle Enterpriseサーバーのホスト名に置き換え、ファイルを保存します。認証が有効な場合は、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も適宜置き換えます。
+
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
@@ -195,7 +201,10 @@ C) [KrugleAI Code 35B + KrugleAI Text Embedding] - SIZE: 23.15 GB RAM/VRAM: 48+ 
 Enter your choice: 
 ```
 
-このステップでは、KrugleAIモデルを取得して読み込むのに時間がかかる場合があります。`✅ KrugleAI models have been initialized`というメッセージが表示されたら、初期化が完了したことを意味します。ネットワーク接続が表示された場合は、ShastaがKrugleAIモデルを取得するために必要です。
+このステップでは、KrugleAIモデルを取得して読み込むのに時間がかかる場合があります。
+
+`✅ KrugleAI models have been initialized`というメッセージが表示されたら、初期化が完了したことを意味します。
+
 
 ### ステップ3: Shastaを起動
 
@@ -256,11 +265,14 @@ cd c:\shasta-win\
 
 ### ステップ1: 設定
 
-Shastaをダウンロードし、パッケージをマシンの任意の場所に解凍します（例: `/opt/shasta-linux`）。
+Shastaをダウンロードし、パッケージを任意の場所に解凍します（例: `/opt/shasta-linux`）。
 
-オプションでモデルデータアーカイブをダウンロードし、Shastaインストーラーのルートディレクトリ（例: `/opt/shasta-linux/.models`）に解凍して配置することができます。
 
-認証が有効な場合は、`/opt/shasta-linux/shasta.conf`を編集し、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`を適宜置き換えます。
+`/shasta-linux/shasta.conf`を編集します。
+* **`hf_`から始まるアクセストークンを最新の内容に変更**　← お手数ですがKrugleの担当エンジニアにご確認ください
+* `YOUR_KE_HOST`をKrugle Enterpriseサーバーのホスト名に変更
+* KAS認証が有効な環境では、`YOUR_KE_USERNAME`と`YOUR_KE_PASSWORD`も変更
+
 
 ```text
 hf_xxxxxxxxxxxxxxxxxxxxxxxxx
@@ -358,7 +370,7 @@ git lfs install
 認証情報を求められたら、以下を使用してください：
 
 - **ユーザー名**: krugleclient
-- **パスワード**: [Kruglet担当者にお問い合わせください]
+- **パスワード**: [Kruglet担当エンジニアにお問い合わせください]
 
 ```shell
 # $SHASTA_INSTALLER_HOME は、shasta コマンドが存在するディレクトリです
