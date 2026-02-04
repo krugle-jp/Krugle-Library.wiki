@@ -2,8 +2,8 @@
 
 バージョン:
 
-- Krugle Enterprise Search: 6.2.9
-- KrugleAI: 0.7.3
+- Krugle Enterprise Search: 6.2.11
+- KrugleAI: 0.8.0
 
 ---
 
@@ -206,7 +206,20 @@ PEM形式の証明書ファイル`krugle-aio-installer/krugle/kng/kse/ssl/server
 % openssl req -newkey rsa:4096 -nodes -sha256 -keyout server.key -x509 -days 3650 -out server.crt
 ```
 
-4. **インストーラーを実行する**
+4. **`krugle-aio-installer/shasta-linux/shasta.conf`ファイルを編集**
+
+* **`hf_`から始まるアクセストークンを最新の内容に変更**　← お手数ですがKrugleの担当エンジニアにご確認ください
+
+```text
+hf_xxxxxxxxxxxxxxxxxxxxxxxxx
+YOUR_KE_API_URL
+YOUR_KE_USERNAME
+YOUR_KE_PASSWORD
+```
+
+
+
+5. **インストーラーを実行する**
 
 ```shell
 % cd krugle-aio-installer/
