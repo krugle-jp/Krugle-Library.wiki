@@ -13,8 +13,6 @@
     - [ネットワーク要件](#ネットワーク要件)
   - [インストール](#インストール)
     - [KrugleAI Shastaサービス](#krugleai-shastaサービス)
-    - [KrugleAI Base Proサービス（オプション）](#krugleai-base-proサービスオプション)
-      - [GPUを搭載したLinuxサーバーにデプロイ](#gpuを搭載したlinuxサーバーにデプロイ)
     - [KLiP for VSCode](#klip-for-vscode)
     - [新しいバージョンへのアップグレード](#新しいバージョンへのアップグレード)
 
