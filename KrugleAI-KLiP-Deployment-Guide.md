@@ -41,7 +41,12 @@
 ### KrugleAI Shastaサービス
 
 [こちら](../Shasta/deployment_guide_ja.md)のガイドに従って、KrugleAI Shastaサービスをデプロイします。
-AiOサーバ内に構築されたShastaを利用する場合はこの手順は不要です。
+
+　＊AiOサーバ内に構築されたShastaを利用する場合はこの手順は不要です。
+
+
+
+***
 
 ### KLiP for VSCode
 
