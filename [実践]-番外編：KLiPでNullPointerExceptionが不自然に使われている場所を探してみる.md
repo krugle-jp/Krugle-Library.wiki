@@ -1,6 +1,6 @@
 # **番外編:** 
 
-# **KLiPを使ってnull以外の条件でNullPointerExceptionが使われている場所を探してみる**
+# **KLiPでNullPointerExceptionが不自然に使われている場所を探してみる**
 
   
 
