@@ -1,6 +1,6 @@
 # **番外編:** 
 
-# **null以外の条件でNullPointerExceptionが使われている場所を AI と一緒に探してみる**
+# **null以外の条件でNullPointerExceptionが使われている場所をKLiPで探してみる**
 
   
 
