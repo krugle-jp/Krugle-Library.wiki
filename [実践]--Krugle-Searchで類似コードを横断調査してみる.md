@@ -161,6 +161,7 @@ grep はやはり速いですし、最初の荒い探索には十分便利です
   
 
 デモサイトから、まずは grep と同じ感覚で検索してみます。
+
 [https://kse.krugle-lab.org/k7/](https://kse.krugle-lab.org/k7/)
 
   
@@ -218,10 +219,12 @@ Krugle Searchの特徴的な機能の一つとして「推奨フィルター」�
 
 余談ですが、ここまでの検索は **KLiP の 🔍 マークにある KrugleKnow 検索**からでも行えます。
 
+
 <img width="260" height="116" alt="image" src="https://github.com/user-attachments/assets/ddce4a44-b7cb-454d-af75-b73112c1874b" />
 
 
 <img width="618" height="739" alt="image" src="https://github.com/user-attachments/assets/19f68aad-1e35-49b5-abc4-85adc9062014" />
+
 
 
 さらに便利なのは、その先です。
@@ -590,7 +593,7 @@ if (res.data == null) {
 
   
 
-[https://kse.krugle-lab.org/k7/](https://kse.krugle-lab.org/k7/)![Attachment.tiff](file:///Attachment.tiff)
+[https://kse.krugle-lab.org/k7/](https://kse.krugle-lab.org/k7/)
 
   
 
@@ -598,7 +601,7 @@ if (res.data == null) {
 
   
 
-[https://github.com/open-erp-systems/erp-backend/](https://github.com/open-erp-systems/erp-backend/)![Attachment.tiff](file:///Attachment.tiff)
+[https://github.com/open-erp-systems/erp-backend/](https://github.com/open-erp-systems/erp-backend/)
 
 ---
 
