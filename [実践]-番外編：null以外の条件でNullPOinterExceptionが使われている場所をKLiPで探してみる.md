@@ -182,10 +182,12 @@ null以外の条件でこの例外クラスが使われている箇所を教え�
 <img width="786" height="131" alt="image" src="https://github.com/user-attachments/assets/4c32ee96-c331-48c2-be7a-2d905edc19a6" />
 
 <img width="785" height="483" alt="image" src="https://github.com/user-attachments/assets/a9f9c435-63ae-457a-93ca-ccf7fdfafd38" />
+
 （長いので以下省略）
+
   
 
-ここは大事です。
+_ここは大事です。_
 
   
 
