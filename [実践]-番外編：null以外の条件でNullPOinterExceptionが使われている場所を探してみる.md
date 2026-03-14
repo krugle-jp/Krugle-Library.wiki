@@ -7,8 +7,7 @@
 _— KLiP の検索コンテキスト + AI 解析を組み合わせる —_
 
   
-
-ここまでは、NullPointerException の実装状況を **Krugle Search** で横断調査する流れを見てきました。
+前回は[Krugle Searchを使って類似コード横断検索](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E5%AE%9F%E8%B7%B5%5D--Krugle-Search%E3%81%A7%E9%A1%9E%E4%BC%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%A8%AA%E6%96%AD%E8%AA%BF%E6%9F%BB%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)ということで、NullPointerException の実装状況を **Krugle Search** で横断調査する流れを見てきました。
 
   
 
