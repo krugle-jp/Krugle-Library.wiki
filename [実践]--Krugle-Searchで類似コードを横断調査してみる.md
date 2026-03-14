@@ -208,6 +208,8 @@ Krugle Searchの特徴的な機能の一つとして「推奨フィルター」�
 
 文字列が多少違っても、「その例外を呼んでいる箇所」という軸で捉えられるのは、構造を意識した検索ならではです。
 
+その他、Krugle Searchの使い方については[こちら](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D-Krugle-Search%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)にありますのでぜひ確認ください。
+
 ---
 
 ## **ちなみに KLiP 側からも使えます**
