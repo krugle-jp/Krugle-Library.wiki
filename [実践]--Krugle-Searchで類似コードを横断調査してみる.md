@@ -1,4 +1,4 @@
-# **Krugle Search でNullPointerException実装を横断調査してみる**
+# **Krugle Search で類似コードを横断調査してみる**
 
   
 
