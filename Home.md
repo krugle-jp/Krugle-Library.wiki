@@ -1,3 +1,7 @@
+## 2026.03.14
+
+### [実践] [Krugle Searchを使って類似コードの横断調査をしてみる](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E5%AE%9F%E8%B7%B5%5D--Krugle-Search%E3%81%A7%E9%A1%9E%E4%BC%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%A8%AA%E6%96%AD%E8%AA%BF%E6%9F%BB%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)を公開しました。
+
 ## 2026.02.05
 
 ### [Tips] [Shastaのインストール、初期化手順の変更について](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D--Shasta%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%80%81%E5%88%9D%E6%9C%9F%E5%8C%96%E6%89%8B%E9%A0%86%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を公開しました。
