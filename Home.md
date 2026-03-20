@@ -1,3 +1,9 @@
+## 2026.03.20
+
+### [Tips] [Temperature TopK TopPの設定値について](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D--Temperature-TopK-TopP%E3%81%AE%E8%A8%AD%E5%AE%9A%E5%80%A4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を公開しました。
+
+
+
 ## 2026.03.14
 
 ### [実践] [Krugle Searchで類似コードの横断調査をしてみる](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E5%AE%9F%E8%B7%B5%5D--Krugle-Search%E3%81%A7%E9%A1%9E%E4%BC%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%A8%AA%E6%96%AD%E8%AA%BF%E6%9F%BB%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)を公開しました。
