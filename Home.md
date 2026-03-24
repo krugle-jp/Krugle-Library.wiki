@@ -47,14 +47,6 @@
 ## 2025.07.06
 ### [Tips][Krugle Searchの使い方](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D-Krugle-Search%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)を公開しました。
 
-## 2025.06.28
-
-### ‐修正済み‐ [Tips] [KLiP v0.7.1への移行時にログインができない事象について](https://github.com/krugle-jp/Krugle-Library/wiki/%E2%80%90%E4%BF%AE%E6%AD%A3%E6%B8%88%E3%81%BF%E2%80%90-%5BTips%5D-KLiP-v0.7.1%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E6%99%82%E3%81%AB%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E4%BA%8B%E8%B1%A1%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を公開しました
-
-
-## 2025.06.17
-### [重要]　新バージョンv0.7.1リリースについての最新情報 を公開しました
-### [Tips]　[KLiPのcontextLength設定とGPU上のVRAM消費量との関係性について](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D-KLiP%E3%81%AEcontextLength%E8%A8%AD%E5%AE%9A%E3%81%A8GPU%E4%B8%8A%E3%81%AEVRAM%E6%B6%88%E8%B2%BB%E9%87%8F%E3%81%A8%E3%81%AE%E9%96%A2%E4%BF%82%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を公開しました
 
 ---
 
