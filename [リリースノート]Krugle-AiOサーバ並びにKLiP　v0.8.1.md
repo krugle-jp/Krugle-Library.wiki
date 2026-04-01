@@ -1,7 +1,7 @@
 **Krugle AIO Installer**
 ---
 ****v0.8.1***
-  - 以下の*Krugle Search v6.2.11*、*KrugleAI Web v0.8.1*, *KrugleAI Shasta v0.8.1*を含む統合インストーラー
+  - 以下の*Krugle Search v6.2.11*、*KrugleAI Web v0.8.1*、 *KrugleAI Shasta v0.8.1*を含む統合インストーラー
   
    
 ****Krugle Search***
