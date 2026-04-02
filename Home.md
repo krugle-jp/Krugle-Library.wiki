@@ -2,6 +2,8 @@
 
 ### [リリースノート][Krugle AiOサーバ並びにKLiP v0.8.1](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5DKrugle-AiO%E3%82%B5%E3%83%BC%E3%83%90%E4%B8%A6%E3%81%B3%E3%81%ABKLiP%E3%80%80v0.8.1)を公開しました。
 
+### [Tips][WSL2環境下で稼働するKrugle関連サービスを外部公開するための設定手順](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D-Windows%E4%B8%8A%E3%81%AEWSL2%E7%92%B0%E5%A2%83%E4%B8%8B%E3%81%A7%E7%A8%BC%E5%83%8D%E3%81%99%E3%82%8BKrugle%E9%96%A2%E9%80%A3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E5%A4%96%E9%83%A8%E5%85%AC%E9%96%8B%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86)を公開しました。
+
 
 ## 2026.03.26
 
