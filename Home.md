@@ -1,3 +1,8 @@
+## 2026.04.02
+
+### [リリースノート][Krugle AiOサーバ並びにKLiP v0.8.1](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5DKrugle-AiO%E3%82%B5%E3%83%BC%E3%83%90%E4%B8%A6%E3%81%B3%E3%81%ABKLiP%E3%80%80v0.8.1)を公開しました。
+
+
 ## 2026.03.26
 
 ### [Tips] [shastaのモデルロード挙動について](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D--shasta-%E3%81%AE%E3%83%A2%E3%83%87%E3%83%AB%E3%83%AD%E3%83%BC%E3%83%89%E6%8C%99%E5%8B%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を公開しました。
