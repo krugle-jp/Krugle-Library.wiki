@@ -255,4 +255,43 @@ WSL2 上の Krugle Services を Windows 経由で外部公開するには、以�
 
 これらを設定することで、WSL2 上で動作する Krugle Services へ、Windows ホスト経由で安定してアクセスできるようになります。
 
+## ** ご参考：`portproxy.bat`の例 **
+
+```bat
+@echo off
+setlocal
+
+REM WSL を起動
+wsl echo WSL started >nul
+
+REM WSL2 の IP アドレスを取得
+for /f "delims=" %%i in ('wsl hostname -I') do set WSL_IP=%%i
+for /f "tokens=1" %%i in ("%WSL_IP%") do set WSL_IP=%%i
+
+if "%WSL_IP%"=="" (
+    echo Failed to detect WSL IP address.
+    exit /b 1
+)
+
+echo WSL IP: %WSL_IP%
+
+REM 既存設定削除
+for %%p in (80 443 5000 5668 8080 9100) do (
+    netsh interface portproxy delete v4tov4 listenaddress=0.0.0.0 listenport=%%p
+)
+
+REM 新規設定追加
+for %%p in (80 443 5000 5668 8080 9100) do (
+    netsh interface portproxy add v4tov4 listenaddress=0.0.0.0 listenport=%%p connectaddress=%WSL_IP% connectport=%%p
+)
+
+echo.
+echo Updated portproxy entries:
+netsh interface portproxy show all
+
+endlocal
+exit /b 0
+
+```
+
 ---
