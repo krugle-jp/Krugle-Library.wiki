@@ -255,7 +255,9 @@ WSL2 上の Krugle Services を Windows 経由で外部公開するには、以�
 
 これらを設定することで、WSL2 上で動作する Krugle Services へ、Windows ホスト経由で安定してアクセスできるようになります。
 
-## ** ご参考：`portproxy.bat`の例 **
+
+---
+##  ご参考：`portproxy.bat`の例 
 
 ```bat
 @echo off
