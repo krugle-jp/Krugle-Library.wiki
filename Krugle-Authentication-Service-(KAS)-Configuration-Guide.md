@@ -50,6 +50,11 @@ KASによる認証/認可を設定することにより、各サービスは以�
 * groups
 * users
 
+AiOサーバ上にOpenLDAPをインストールしている場合は、ポート389番をファイアウォールで許可してください。
+```shell
+ufw allow 389
+ufw status | grep 389
+```
 
 
 ## [AiOサーバ]　環境設定
