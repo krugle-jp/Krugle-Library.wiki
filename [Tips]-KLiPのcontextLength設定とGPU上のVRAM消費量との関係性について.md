@@ -55,6 +55,12 @@
 <p class="p2"><br></p>
 <p class="p1">LLM が生成する出力トークン数の上限です。</p>
 <p class="p1">長い回答を返せるようになりますが、必要以上に大きい値を設定すると、応答完了までの時間が長くなることがあります。</p>
+<p class="p2"><br></p>
+<p class="p4"><span class="s4"><h3><b>contextLengthとmaxTokensの関係性</b></h3></span></p>
+<p class="p2"><br></p>
+<p class="p1">一般的に、contextLenghthに対するmaxTokensの割合は4:1がベストバランスとされています。</p>
+<p class="p1">長い回答を得たい場合にはその割合を最大で2：1まで拡大することができますが、それを超えることは回答精度やリソース消費の観点からお勧めできません。</p>
+<p class="p2"><br></p>
 <p class="p4"><span class="s4"><hr></span></p>
 <p class="p4"><span class="s4"><h2><b>実際のVRAM消費は「設定値」だけでは決まらない</b></h2></span></p>
 <p class="p2"><br></p>
