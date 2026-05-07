@@ -59,7 +59,7 @@
 <p class="p4"><span class="s4"><h3><b>contextLengthとmaxTokensの関係性</b></h3></span></p>
 <p class="p2"><br></p>
 <p class="p1">一般的に、contextLenghthに対するmaxTokensの割合は4:1がベストバランスとされています。</p>
-<p class="p1">長い回答を得たい場合にはその割合を最大で2：1まで拡大することができますが、それを超えることは回答精度やリソース消費の観点からお勧めできません。</p>
+<p class="p1">長い回答を得たい場合にはその割合を最大で2:1まで拡大することができますが、それを超えることは回答精度やリソース消費の観点からお勧めできません。</p>
 <p class="p2"><br></p>
 <p class="p4"><span class="s4"><hr></span></p>
 <p class="p4"><span class="s4"><h2><b>実際のVRAM消費は「設定値」だけでは決まらない</b></h2></span></p>
