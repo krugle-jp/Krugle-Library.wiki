@@ -359,11 +359,12 @@ sudo systemctl stop shasta
 
 2. まだインストールしていない場合は、Git LFSをインストールします：
 
-```shell
-apt-get install git-lfs
-# git-lfsがインストールされていることを確認してください (https://git-lfs.com)
-git lfs install
 ```
+[ubuntu] apt-get install git-lfs
+[mac] brew install git-lfs
+[win] winget install -e --id GitHub.GitLFS
+```
+
 
 3. LLM重みファイル（例：KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M）をダウンロードします。
 
@@ -384,9 +385,12 @@ cd .models
 
 例: [KrugleAI Code 15B + KrugleAI Text Embedding]
 
-> 警告： フォルダ名にある`krugle_`プレフィックスに注意してください：`krugle_KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M`
+> 警告： ダウンロードファイル名にある`krugle_`プレフィックスに注意してください：
+
+`krugle_KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M`
 
 ```shell
+git clone https://huggingface.co/krugle/KrugleAI-Code-35B-Chat-V1.0-GGUF.Q5_K_M krugle_KrugleAI-Code-35B-Chat-V1.0-GGUF.Q5_K_M
 git clone https://huggingface.co/krugle/KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M krugle_KrugleAI-Code-15B-Chat-V2.0-GGUF.Q5_K_M
 git clone https://huggingface.co/krugle/KrugleAI-text-embedding-V1.0-GGUF.Q8_0 krugle_KrugleAI-text-embedding-V1.0-GGUF.Q8_0
 ```
@@ -413,6 +417,20 @@ Enter Y for offline installation, or any other key for online installation
 ```
 
 `Y`と入力してください。
+
+```text
+Please choose an LLM to install:
+
+A) ✨🥇 [KrugleAI Code 15B + KrugleAI Text Embedding] - SIZE: 10.15 GB RAM/VRAM: 15+ GB
+B) [KrugleAI Code 10B + KrugleAI Text Embedding] - SIZE: 8.85 GB RAM/VRAM: 15+ GB
+C) [KrugleAI Code 35B + KrugleAI Text Embedding] - SIZE: 23.15 GB RAM/VRAM: 48+ GB
+```
+
+インストールするモデルを選択してください。`A/B/C`
+
+5. インストール完了後、`shasta ls`コマンドにて意図したモデルがインストールされていることを確認
+
+　　＊インストールが成功した場合、手順中で作成した.modelsフォルダは自動的に削除されます
 
 ---
 
