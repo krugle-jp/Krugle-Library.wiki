@@ -4,7 +4,7 @@ Krugle SquadとBiblioのリリースに伴い、導入手順書を公開しま�
 * [Krugle Squad導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleSquad%E2%80%90Deployment%E2%80%90Guide)
 * [Krugle Combo(Biblio + Squad)導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleCombo%E2%80%90Deployment%E2%80%90Guide)
 
-* [AWS環境でのBedrock構成ガイド](https://github.com/krugle-jp/Krugle-Library/wiki/AWS%E2%80%90Bedrock%E2%80%90SetupGuide)
+* [[Tips]Biblio/Squad用AWS Bedrock構成ガイド](https://github.com/krugle-jp/Krugle-Library/wiki/AWS%E2%80%90Bedrock%E2%80%90SetupGuide)
 
 ## 2026.04.02
 
