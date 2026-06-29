@@ -30,7 +30,9 @@ Flow Lite は同一ホストに導入することも、別のGPUサーバーに�
 ```bash
 https://downloads.krugle.org/.archaea/.lab/
 　flow-lite-gpu-*.tar.gz
+　biblio-*.tar.gz
 　krugle-squad-*.tar.gz
+  combo-*.tar.gz
 　
 https://downloads.krugle.org/.archaea/
 　checkpoints.tgz
