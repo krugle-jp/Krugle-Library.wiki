@@ -228,9 +228,6 @@ docker ps
 docker stats
 ```
 
-正常稼働時のKrugle Squad(Flow-liteを除く)のdocker stats出力例：
-![[Pasted image 20260629061332.png]]
-
 ---
 
 ## **6.4 コンテナログの確認**
