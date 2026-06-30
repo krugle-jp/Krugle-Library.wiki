@@ -105,8 +105,9 @@ sudo ./fingerprint.sh > fingerprint.txt
 ```text
 /opt/flow-lite/archaea.lic
 ```
-注意）
-　ライセンスファイルを受領するまで、以降のステップへの進行はお待ちください。
+注意：
+ライセンスファイルを受領するまで、以降のステップへの進行はお待ちください。
+
 
 ## **3.6 Flow Lite の再起動**
 
