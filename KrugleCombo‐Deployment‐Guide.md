@@ -111,6 +111,10 @@ sudo ./fingerprint.sh > fingerprint.txt
 ```text
 /opt/flow-lite/archaea.lic
 ```
+注意：
+* ライセンスファイルを受領するまで、以降のステップへの進行はお待ちください。
+
+
 
 ## **3.6 Flow Lite の再起動**
 
@@ -161,7 +165,7 @@ Embedding API Key:
 ```
 
 
-インストール中求められる `Flow Lite Service Host` に対し、今回の「Flow Liteを同一ホスト上で動かす場合」にはデフォルトのままか、あるいは`flow-lite`と回答します。
+インストール中求められる `Flow Lite Service Host` に対し、今回の「Flow Liteを同一ホスト上で動かす場合」にはデフォルトのまま`flow-lite`と回答します。
 
 Flow Lite が別のGPUサーバー上にある場合は、Flow Lite サーバーのIPアドレスを入力します。
 例：`192.168.0.1`
@@ -301,7 +305,9 @@ https://<host>/
 ```text
 https://<host>/biblio/
 ```
-　＊管理ユーザ(admin)は`/opt/biblio/.env`の`AUTH_ACCOUNTS`で設定してください。(default:admin/a12345678)
+
+* デフォルトの管理ユーザ:　admin/123456
+* ログイン後、実際に利用されるユーザごとにアカウントを作成してください。
 
 
 ---
