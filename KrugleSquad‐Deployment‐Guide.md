@@ -16,7 +16,7 @@
 A → B 
 ```
 
-Krugle Squad(ArcFact)とFlow Liteを同一のGPU搭載ホスト上に導入します。  
+本書では、Krugle Squad(ArcFact)とFlow Liteを同一のGPU搭載ホスト上に導入するシナリオに沿って記載します。  
 既に導入済みで稼働中のFlow Liteサービスを利用する場合は、手順中の指示に従ってください。
 
 ---
@@ -58,7 +58,7 @@ server.key
 Flow LiteをArcFact(Squad)と同一のGPUホスト上に導入します。  
 
 #### 注意: 
-### * 別サーバ上で既に稼働中のFlow Liteを使用する場合はこの手順3をスキップしてください。
+####　別サーバ上で既に稼働中のFlow Liteを使用する場合はこの手順3をスキップしてください。
 
 ## **3.1 パッケージの展開**
 
@@ -176,8 +176,8 @@ sudo systemctl start arcfact
 ```text
 https://<host>/
 ```
-   ＊初回のログインには`今すぐ登録`から`招待コード` を使用したアカウント登録が必要です。
-   ＊`招待コード`は`/opt/arcfact/.env` 中の`INVITATION_CODE`で設定してください。(default:ano94great)
+* 初回のログインには`今すぐ登録`から`招待コード` を使用したアカウント登録が必要です。
+* `招待コード`は`/opt/arcfact/.env` 中の`INVITATION_CODE`で設定してください。(default:ano94great)
    　　
 
 ---
