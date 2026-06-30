@@ -106,7 +106,7 @@ sudo ./fingerprint.sh > fingerprint.txt
 /opt/flow-lite/archaea.lic
 ```
 注意：
-ライセンスファイルを受領するまで、以降のステップへの進行はお待ちください。
+* ライセンスファイルを受領するまで、以降のステップへの進行はお待ちください。
 
 
 ## **3.6 Flow Lite の再起動**
@@ -189,7 +189,7 @@ sudo /opt/biblio/db-migrate.sh
 ```
 
 注意：  
-`db-migrate.sh` は、必ず Biblio 起動後に実行してください。
+* `db-migrate.sh` は、必ず Biblio 起動後に実行してください。
 
 
 ---
@@ -202,8 +202,8 @@ sudo /opt/biblio/db-migrate.sh
 ```text
 https://<host>/
 ```
-　＊管理ユーザ：：admin/123456
-　＊ログイン後、実際に利用されるユーザごとにアカウントを作成してください。
+　* 管理ユーザ：：admin/123456
+　* ログイン後、実際に利用されるユーザごとにアカウントを作成してください。
 
 
 
