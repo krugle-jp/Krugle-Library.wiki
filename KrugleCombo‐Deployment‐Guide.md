@@ -295,8 +295,8 @@ Combo Gateway の導入により、Biblio と Squad(ArcFact) が同一アドレ�
 ```text
 https://<host>/
 ```
-   ＊初回のログインには`今すぐ登録`から`招待コード` を使用したアカウント登録が必要です。
-   ＊`招待コード`は`/opt/arcfact/.env` 中の`INVITATION_CODE`で設定してください。(default:ano94great)
+* 初回のログインには`今すぐ登録`から`招待コード` を使用したアカウント登録が必要です。
+* `招待コード`は`/opt/arcfact/.env` 中の`INVITATION_CODE`で設定してください。(default:ano94great)
    　　
 
 ## **7.2 Krugle Biblio へのアクセス**
