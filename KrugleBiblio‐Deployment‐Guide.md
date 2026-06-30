@@ -105,6 +105,8 @@ sudo ./fingerprint.sh > fingerprint.txt
 ```text
 /opt/flow-lite/archaea.lic
 ```
+注意）
+　ライセンスファイルを受領するまで、以降のステップへの進行はお待ちください。
 
 ## **3.6 Flow Lite の再起動**
 
@@ -197,9 +199,11 @@ sudo /opt/biblio/db-migrate.sh
 `<host>` には、導入したサーバーのホスト名またはIPアドレスを指定してください。
    
 ```text
-https://<host>/biblio/
+https://<host>/
 ```
-　＊管理ユーザ(admin)は`/opt/biblio/.env`の`AUTH_ACCOUNTS`で設定してください。(default:admin/a12345678)
+　＊管理ユーザ：：admin/123456
+　＊ログイン後、実際に利用されるユーザごとにアカウントを作成してください。
+
 
 
 
