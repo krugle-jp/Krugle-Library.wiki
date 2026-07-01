@@ -5,7 +5,7 @@ Krugle SquadとBiblioのリリースに伴い、導入手順書を公開しま�
 * [Krugle Combo(Biblio + Squad)導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleCombo%E2%80%90Deployment%E2%80%90Guide)
 
 * [[Tips]Biblio/Squad用AWS Bedrock構成ガイド](https://github.com/krugle-jp/Krugle-Library/wiki/AWS%E2%80%90Bedrock%E2%80%90SetupGuide)
-
+* [[Tips]Biblioの埋め込みモデルにOllama/Qwen3-Embeddingを使用する](https://github.com/krugle-jp/Krugle-Library/wiki/Install%E2%80%90Ollama%E2%80%90Embedding%E2%80%90for%E2%80%90Biblio)
 ## 2026.04.02
 
 ### [リリースノート][Krugle AiOサーバ並びにKLiP v0.8.1](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5DKrugle-AiO%E3%82%B5%E3%83%BC%E3%83%90%E4%B8%A6%E3%81%B3%E3%81%ABKLiP%E3%80%80v0.8.1)を公開しました。
