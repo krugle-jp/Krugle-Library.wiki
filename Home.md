@@ -4,7 +4,7 @@ Krugle SquadとBiblioのリリースに伴い、各シナリオに即した導�
 * [Krugle Squad導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleSquad%E2%80%90Deployment%E2%80%90Guide)
 * [Krugle Combo(Biblio + Squad)導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleCombo%E2%80%90Deployment%E2%80%90Guide)
 
-* [[Tips]Biblio/Squad用AWS Bedrock構成ガイド](https://github.com/krugle-jp/Krugle-Library/wiki/AWS%E2%80%90Bedrock%E2%80%90SetupGuide)
+* [[Tips]Biblio/Squad用AWS Bedrock構成ガイド](https://github.com/krugle-jp/Krugle-Library/wiki/AWS%E2%80%90Bedrock%E2%80%90for%E2%80%90Biblio%E2%80%90Squad)
 * [[Tips]Biblioの埋め込みモデルにOllama/Qwen3-Embeddingを使用する](https://github.com/krugle-jp/Krugle-Library/wiki/Install%E2%80%90Ollama%E2%80%90Embedding%E2%80%90for%E2%80%90Biblio)
 ## 2026.04.02
 
