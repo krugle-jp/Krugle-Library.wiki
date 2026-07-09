@@ -28,13 +28,12 @@ Flow Lite は同一ホストに導入することも、別のGPUサーバーに�
 ## 2.1 インストーラーパッケージのダウンロード
 
 ```bash
-https://downloads.krugle.org/.archaea/.lab/
+https://downloads.krugle.org/.archaea/
 　flow-lite-gpu-*.tar.gz
 　biblio-*.tar.gz
 　krugle-squad-*.tar.gz
   combo-*.tar.gz
 　
-https://downloads.krugle.org/.archaea/
 　checkpoints.tgz
 ```
 
