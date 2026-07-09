@@ -27,11 +27,10 @@ A → B
 以下の3つのパッケージが、あらかじめ導入対象サーバー上に配置されていることを確認してください。
 
 ```bash
-https://downloads.krugle.org/.archaea/.lab/
+https://downloads.krugle.org/.archaea/
 　flow-lite-gpu-*.tar.gz
 　krugle-squad-*.tar.gz
 　
-https://downloads.krugle.org/.archaea/
 　checkpoints.tgz
 ```
 
