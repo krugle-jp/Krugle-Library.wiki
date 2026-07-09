@@ -26,11 +26,10 @@ Krugle BiblioとFlow Liteは一つのGPUを搭載したホスト上に導入し�
 以下の3つのパッケージが、あらかじめ導入対象サーバー上に配置されていることを確認してください。
 
 ```bash
-https://downloads.krugle.org/.archaea/.lab/
+https://downloads.krugle.org/.archaea/
 　flow-lite-gpu-*.tar.gz
 　biblio-*.tar.gz
 　
-https://downloads.krugle.org/.archaea/
 　checkpoints.tgz
 ```
 
