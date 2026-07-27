@@ -470,6 +470,7 @@ sudo git config --system --add safe.directory '*'
 # 13. Basic認証ファイルの作成
 
 認証ファイル用ディレクトリを作ります。
+パスワードの長さは16文字以上にしてください。
 
 ```bash
 sudo mkdir -p /etc/apache2/git
