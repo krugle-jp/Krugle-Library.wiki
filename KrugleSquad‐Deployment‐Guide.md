@@ -31,7 +31,7 @@ https://downloads.krugle.org/.archaea/
 　flow-lite-gpu-*.tar.gz
 　krugle-squad-*.tar.gz
 　
-　checkpoints.tgz
+　checkpoints.tgz [Option]
 ```
 
 ## **2.2 HTTPS用証明書ファイルの準備**
@@ -79,7 +79,8 @@ sudo ./install.sh
 - マルチモーダルモデル用のAPIキー
 
 
-## **3.3 checkpointモデルの展開**
+## **3.3 [Option] checkpointモデルの展開**
+このステップは、デフォルトの日本語パーサー`Linguastar`に替えて`Ingestar`を使用する場合にのみ必要です。
 
 ```bash
 tar -xzf checkpoints.tgz -C /opt/flow-lite/
