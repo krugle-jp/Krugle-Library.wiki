@@ -238,6 +238,28 @@ LLM_BINDING_API_KEY=<Bedrock API Key>
 
 ```
 
+なお、Anthropicモデルを使用する場合は以下の内容に変更してください。
+Biblioの.env
+```
+### MULTI MODAL LLM
+MULTI_MODAL_LLM_BINDING=openai
+MULTI_MODAL_LLM_MODEL=moonshotai.kimi-k2.5
+MULTI_MODAL_LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/v1
+MULTI_MODAL_LLM_BINDING_API_KEY=<Bedrock API Key>
+
+
+### LLM Binding type: anthropic, openai, ollama, lollms, azure_openai
+LLM_BINDING=bedrock
+LLM_MODEL=anthropic.claude-haiku-4-5
+
+LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/v1
+ANTHROPIC_API_KEY=<Bedrock API Key>
+LLM_BINDING_API_KEY=<Bedrock API Key>
+
+```
+
+
+
 
 ---
 
