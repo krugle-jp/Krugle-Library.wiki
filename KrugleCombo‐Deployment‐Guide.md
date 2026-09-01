@@ -34,7 +34,7 @@ https://downloads.krugle.org/.archaea/
 　krugle-squad-*.tar.gz
   combo-*.tar.gz
 　
-　checkpoints.tgz
+　checkpoints.tgz [Option]
 ```
 
 ## 2.2 HTTPS通信用の証明書ファイルの準備
@@ -80,19 +80,14 @@ sudo ./install.sh
 - マルチモーダルモデル用のAPIキー
 
 
-## **3.3 checkpointモデルの展開**
+## **3.3 [Option]checkpointモデルの展開**
+このステップは、デフォルトの日本語パーサー`Linguastar`に替えて`Ingestar`を使用する場合にのみ必要です。
 
 ```bash
 tar -xzf checkpoints.tgz -C /opt/flow-lite/
 ```
 
-## **3.4 Flow Lite サービスの起動**
-
-```bash
-sudo systemctl start flow-lite
-```
-
-## **3.5 ライセンス登録**
+## **3.4 ライセンス登録**
 
 Flow Lite のみライセンス登録が必要です。
 
@@ -114,14 +109,14 @@ sudo ./fingerprint.sh > fingerprint.txt
 * ライセンスファイルを受領するまで、以降のステップへの進行はお待ちください。
 
 
+## **3.5 Flow Lite サービスの起動**
+ライセンスファイル配置後、Flow Lite を起動します。
 
-## **3.6 Flow Lite の再起動**
-
-ライセンスファイル配置後、Flow Lite を再起動します。
 
 ```bash
-sudo systemctl restart flow-lite
+sudo systemctl start flow-lite
 ```
+
 
 
 ---
