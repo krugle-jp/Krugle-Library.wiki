@@ -81,7 +81,7 @@ sudo ./install.sh
 
 
 ## **3.3 [Option]checkpointモデルの展開**
-このステップは、デフォルトの日本語パーサー`Linguastar`に替えて`Ingestar`を使用する場合にのみ必要です。
+このステップは、デフォルトの日本語パーサー`Linguastar`に替えて`Ingestar`を使用する場合にのみ必要ですので、通常はスキップしてください。
 
 ```bash
 tar -xzf checkpoints.tgz -C /opt/flow-lite/
