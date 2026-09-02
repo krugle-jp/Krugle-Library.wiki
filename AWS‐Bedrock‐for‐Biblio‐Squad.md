@@ -1,9 +1,9 @@
 
-# **Krugle Biblio/Squad から Bedrock Kimi K2.5 を利用する**
+# **Krugle Biblio/Squad から AWS Bedrockモデル を利用する**
 
 ## **1. 目的**
 
-本手順書では、Krugle BiblioやSquad から AWS Bedrock 上の Moonshot Kimi K2.5 モデルを利用できるようにするための設定手順を説明します。 
+本手順書では、Krugle BiblioやSquad から AWS Bedrock 上のモデルを利用できるようにするための設定手順を説明します。 
 
 
 Krugle Biblio/Squad は OpenAI 互換プロトコルに対応しており、AWS Bedrock の `bedrock-mantle` エンドポイントも OpenAI 互換インターフェースを提供しています。
@@ -200,12 +200,26 @@ curl
 
 Krugle Squad の `.env` に、以下の値を設定します。
 
+
+OpenAI APIを利用したモデルの場合
+
 ```dotenv
 LLM_API_KEY=<Bedrock API Key>
 LLM_API_BASE_URL=https://bedrock-mantle.ap-northeast-1.api.aws/v1
-LLM_NAME=moonshotai.kimi-k2.5
-#DISABLE_LLM_PROXY=true # この行はコメントアウトしたままにする
+LLM_NAME=moonshotai.kimi-k2.5　#任意のモデル名
+LLM_PROVIDER=openai
 ```
+
+Anthropic APIを利用したモデルの場合
+
+```dotenv
+LLM_API_KEY=<Bedrock API Key>
+LLM_API_BASE_URL=https://bedrock-mantle.ap-northeast-1.api.aws/anthropic
+LLM_NAME=anthropic.claude-haiku-4-5　#任意のAnthropicモデル名
+LLM_PROVIDER=bedrock
+```
+
+
 
 各項目の意味は以下の通りです。
 
@@ -220,7 +234,10 @@ LLM_NAME=moonshotai.kimi-k2.5
 
 
 Biblioの.env
-```
+
+OpenAI APIを利用する場合
+
+```dotenv
 ### MULTI MODAL LLM
 MULTI_MODAL_LLM_BINDING=openai
 MULTI_MODAL_LLM_MODEL=moonshotai.kimi-k2.5
@@ -238,13 +255,13 @@ LLM_BINDING_API_KEY=<Bedrock API Key>
 
 ```
 
-なお、Anthropicモデルを使用する場合は以下の内容に変更してください。
-Biblioの.env
-```
+Anthropicモデルを利用する場合
+
+```dotenv
 ### MULTI MODAL LLM
 MULTI_MODAL_LLM_BINDING=openai
 MULTI_MODAL_LLM_MODEL=moonshotai.kimi-k2.5
-MULTI_MODAL_LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/v1
+MULTI_MODAL_LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/anthropic
 MULTI_MODAL_LLM_BINDING_API_KEY=<Bedrock API Key>
 
 
@@ -284,12 +301,16 @@ Krugle Squad を起動または再起動し、チャットまたはエージェ�
 現時点では、OpenAI プロトコルでの接続のみが確認されています。
 
 そのため、`LLM_API_BASE_URL` は必ず以下のように `/v1` を含む OpenAI 互換パスを指定してください。
-
 ```dotenv
 LLM_API_BASE_URL=https://bedrock-mantle.ap-northeast-1.api.aws/v1
 ```
 
-Anthropic プロトコル向けの設定は使用しないでください。
+
+Anthropic プロトコルでの接続の場合、必ず`/anthropc`を含むURLを指定してください。
+```dotenv
+LLM_API_BASE_URL=https://bedrock-mantle.ap-northeast-1.api.aws/anthropic
+```
+
 
 ---
 
