@@ -6,7 +6,7 @@
 本手順書では、Krugle BiblioやSquad から AWS Bedrock 上のモデルを利用できるようにするための設定手順を説明します。 
 
 
-Krugle Biblio/Squad は OpenAI 互換プロトコルに対応しており、AWS Bedrock の `bedrock-mantle` エンドポイントも OpenAI 互換インターフェースを提供しています。
+Krugle Biblio/Squad は OpenAI 互換プロトコルとAnthropic互換プロトコルに対応しており、AWS Bedrock の `bedrock-mantle` エンドポイントも OpenAI 互換インターフェースとAnthropic互換インターフェースを提供しています。
 
 そのため、LiteLLM などの中継プロキシを用意せず、Krugle Biblio/Squad から `bedrock-mantle` に直接接続できます。
 
@@ -17,9 +17,6 @@ bedrock-mantle endpoint
   ──>
 Kimi K2.5
 ```
-
-現時点で動作確認されているのは **OpenAI プロトコルによる接続のみ** です。  
-Anthropic プロトコルは未対応のため、本手順では OpenAI プロトコルを使用します。
 
 ---
 
@@ -202,7 +199,6 @@ Krugle Squad の `.env` に、以下の値を設定します。
 
 
 OpenAI APIを利用したモデルの場合
-
 ```dotenv
 LLM_API_KEY=<Bedrock API Key>
 LLM_API_BASE_URL=https://bedrock-mantle.ap-northeast-1.api.aws/v1
@@ -211,7 +207,6 @@ LLM_PROVIDER=openai
 ```
 
 Anthropic APIを利用したモデルの場合
-
 ```dotenv
 LLM_API_KEY=<Bedrock API Key>
 LLM_API_BASE_URL=https://bedrock-mantle.ap-northeast-1.api.aws/anthropic
@@ -236,7 +231,6 @@ LLM_PROVIDER=bedrock
 Biblioの.env
 
 OpenAI APIを利用する場合
-
 ```dotenv
 ### MULTI MODAL LLM
 MULTI_MODAL_LLM_BINDING=openai
@@ -256,10 +250,9 @@ LLM_BINDING_API_KEY=<Bedrock API Key>
 ```
 
 Anthropicモデルを利用する場合
-
 ```dotenv
 ### MULTI MODAL LLM
-MULTI_MODAL_LLM_BINDING=openai
+MULTI_MODAL_LLM_BINDING=bedrock
 MULTI_MODAL_LLM_MODEL=moonshotai.kimi-k2.5
 MULTI_MODAL_LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/anthropic
 MULTI_MODAL_LLM_BINDING_API_KEY=<Bedrock API Key>
@@ -269,7 +262,7 @@ MULTI_MODAL_LLM_BINDING_API_KEY=<Bedrock API Key>
 LLM_BINDING=bedrock
 LLM_MODEL=anthropic.claude-haiku-4-5
 
-LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/v1
+LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/anthropic
 ANTHROPIC_API_KEY=<Bedrock API Key>
 LLM_BINDING_API_KEY=<Bedrock API Key>
 
