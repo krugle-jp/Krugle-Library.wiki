@@ -1,4 +1,4 @@
-## 2026.06.30
+## 2026.09.02更新
 Krugle SquadとBiblioのリリースに伴い、各シナリオに即した導入手順書と関連Tipsを公開しました。
 * [Krugle Biblio導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleBiblio%E2%80%90Deployment%E2%80%90Guide)
 * [Krugle Squad導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleSquad%E2%80%90Deployment%E2%80%90Guide)
