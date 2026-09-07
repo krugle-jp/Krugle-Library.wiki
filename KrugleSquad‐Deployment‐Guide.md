@@ -155,7 +155,19 @@ Squad Web UI 用のSSL証明書を配置します。
 sudo cp server.crt server.key /opt/arcfact/ssl/
 ```
 
-## **4.4 Krugle Squad(arcfact.service)の起動**
+## **4.4 エージェント言語の日本語化**
+
+環境変数`.env`を編集して、エージェントがプロンプトで使用する言語を日本語化します。
+
+```bash
+sudo vi /opt/arcfact/.env
+```
+
+```
+PROMPT_LANGUAGE=jp ##デフォルトはenになっている箇所をjpに変更してください
+```
+
+## **4.5 Krugle Squad(arcfact.service)の起動**
 
 Krugle Squad (ArcFact) を起動します。
 ```bash
