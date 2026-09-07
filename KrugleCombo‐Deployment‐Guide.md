@@ -228,7 +228,23 @@ Squad Web UI 用のSSL証明書を配置します。
 ```bash
 sudo cp server.crt server.key /opt/arcfact/ssl/
 ```
-## **5.4 注意事項**
+
+## **5.4 エージェント言語の日本語化**
+
+環境変数`.env`を編集して、エージェントがプロンプトで使用する言語を日本語化します。
+
+```bash
+sudo vi /opt/arcfact/.env
+```
+
+```
+PROMPT_LANGUAGE=jp ##デフォルトはenになっている箇所をjpに変更してください
+```
+
+
+
+
+## **5.5 注意事項**
 
 **この時点では ArcFact を起動しないでください。**
 
