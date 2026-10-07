@@ -65,11 +65,11 @@ Microsoft SQL Server、Oracle、Google Connectorを追加しました。
 
 ### 【重要】アップグレード時の注意事項
 
-1. .envの以下の行のコメントアウトしてください
+1. `/opt/arcfact/.env`の以下の行をコメントアウト
 ```
 #RECIPE_ENCRYPTION_KEY=
 ```
-2. .envへの以下の設定の追加
+2. 同じく`/opt/arcfact/.env`に以下の設定を追加
 ```
 ALLOW_INSECURE_DEFAULTS=true
 ```
