@@ -8,7 +8,7 @@
 ### 【重要】アップデート時の注意事項
 * 今回のリリースでは `~/flow-lite-gpu/upgrade.sh`は使用できません。
 * 新インストーラーの`/opt/flow-lite/uninstall.sh`でアンインストールの上、`~/flow-lite-gpu/install.sh`で再インストールしてください。
-* 再インストールに向けて、ライセンスファイル`/opt/flow-lite/archaea.lic`を一時退避し、再インストール完了後に同位置に再配置してください。
+* 再インストールに向けてライセンスファイル`/opt/flow-lite/archaea.lic`を一時退避し、再インストール完了後に同位置に再配置してください。
 ```sh
 sudo cp /opt/flow-lite/archaea.lic $HOME/.
 sudo ./opt/flow-lite/uninstall.sh
