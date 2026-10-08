@@ -78,13 +78,13 @@ Microsoft SQL Server、Oracle、Google Connectorを追加しました。
 このほか、システムアナウンス、Text Embeddingサービス、新しいSynapseレイアウトおよびテーマを追加し、モデル課金、画像表示、音声再生、アカウント切り替え、Maestro再接続などの不具合を修正しました。
 
 ### 【重要】アップデート時の注意事項
-v0.3.xからのアップデートの際は、`~/squad/upgrade.sh`が使用できます。
+1. v0.3.xからのアップデートの際は、`~/squad/upgrade.sh`が使用できます。
 
-1. `/opt/arcfact/.env`の以下の行をコメントアウト
+2. `/opt/arcfact/.env`の以下の行をコメントアウト
 ```
 #RECIPE_ENCRYPTION_KEY=
 ```
-2. 同じく`/opt/arcfact/.env`に以下の設定を追加
+3. 同じく`/opt/arcfact/.env`に以下の設定を追加
 ```
 ALLOW_INSECURE_DEFAULTS=true
 ```
