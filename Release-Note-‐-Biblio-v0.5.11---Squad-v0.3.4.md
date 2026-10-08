@@ -1,6 +1,6 @@
 # Flow Lite v1.5.6
 
-### 【重要】アップグレード時の注意事項
+### 【重要】アップデート時の注意事項
 今回のリリースでは `~/flow-lite-gpu/upgrade.sh`は使用できません。
 新インストーラーの`/opt/flow-lite/uninstall.sh`でアンインストールの上、`~/flow-lite-gpu/install.sh`で再インストールしてください。
 
