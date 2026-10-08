@@ -1,13 +1,13 @@
 # Flow Lite v1.5.6
 
-### 【重要】アップデート時の注意事項
-今回のリリースでは `~/flow-lite-gpu/upgrade.sh`は使用できません。
-新インストーラーの`/opt/flow-lite/uninstall.sh`でアンインストールの上、`~/flow-lite-gpu/install.sh`で再インストールしてください。
-
-
 - LinguaStarエンジンの最適化
 - 軽微な不具合の修正
 
+
+
+### 【重要】アップデート時の注意事項
+今回のリリースでは `~/flow-lite-gpu/upgrade.sh`は使用できません。
+新インストーラーの`/opt/flow-lite/uninstall.sh`でアンインストールの上、`~/flow-lite-gpu/install.sh`で再インストールしてください。
 
 
 ---
