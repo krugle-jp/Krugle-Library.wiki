@@ -82,14 +82,14 @@ Microsoft SQL Server、Oracle、Google Connectorを追加しました。
 ファイル同期ではデバイス管理に対応し、クライアントの再インストールやリセット後も既存のペアリング情報を再利用できるようになりました。
 このほか、システムアナウンス、Text Embeddingサービス、新しいSynapseレイアウトおよびテーマを追加し、モデル課金、画像表示、音声再生、アカウント切り替え、Maestro再接続などの不具合を修正しました。
 
-### 【重要】アップデート時の注意事項
+### 【重要】インストール／アップデート時の注意事項
 1. v0.3.xからのアップデートの際は、`~/squad/upgrade.sh`が使用できます。
 
-2. `/opt/arcfact/.env`の以下の行をコメントアウト
+2. [新規インストール時のみ] `/opt/arcfact/.env`の以下の行をコメントアウト
 ```
 #RECIPE_ENCRYPTION_KEY=
 ```
-3. 同じく`/opt/arcfact/.env`に以下の設定を追加
+3. [新規インストール時ならびにアップデート時] `/opt/arcfact/.env`に以下の設定を追加
 ```
 ALLOW_INSECURE_DEFAULTS=true
 ```
