@@ -1,3 +1,8 @@
+## 2026.10.22更新
+Krugle Biblio v0.5.12、Krugle Squad v0.3.7のリリースノートを公開しました。
+* [Release Note - Biblio v0.5.12 / Squad 0.3.7](https://github.com/krugle-jp/Krugle-Library/wiki/Release-Note-%E2%80%90-Biblio-v0.5.12-Squad-v0.3.7)
+
+
 ## 2026.10.07更新
 Krugle Biblio v0.5.11、Krugle Squad v0.3.4リリースノートを公開しました。
 * [Release Note - Biblio v0.5.11 / Squad v0.3.4](https://github.com/krugle-jp/Krugle-Library/wiki/Release-Note-%E2%80%90-Biblio-v0.5.11---Squad-v0.3.4)
