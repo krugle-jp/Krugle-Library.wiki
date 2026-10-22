@@ -245,7 +245,7 @@ PROMPT_LANGUAGE=jp ##デフォルトはenになっている箇所をjpに変更�
 #RECIPE_ENCRYPTION_KEY=
 ```
 
-* HTTPSサーバ設定の調整
+* HTTPSサーバ設定パラメータの追記
 ```
 ALLOW_INSECURE_DEFAULTS=true
 ```
