@@ -175,3 +175,20 @@ ALLOW_INSECURE_DEFAULTS=true
 
 - 自動割り当てされたWorker・Skill以外の資産を持たないユーザーをWeb管理コンソールから削除できない問題の修正。
 - Web管理コンソールのコンテナイメージ実行環境に存在する既知のセキュリティ脆弱性の修正。
+
+
+
+## Krugle Combo Server (build:20261108154753)
+
+**リリース日：2026年11月18日**
+
+### 【重要】インストール／アップデート時の注意事項
+
+Flow-lite、Biblio、Squadのバージョンアップ作業完了後に以下の手順にて行ってください。
+1. 新バージョンのインストーラを解凍後、`.~/combo/uninstall.sh`から旧バージョンをアンインストール
+2. `.~/combo/install.sh`にて新バージョンをインストール
+
+### 
+
+
+[combo-20261108154753](https://downloads.krugle.org/.archaea/combo-20261108154753.tar.gz)
