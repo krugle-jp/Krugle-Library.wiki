@@ -189,6 +189,3 @@ Flow-lite、Biblio、Squadのバージョンアップ作業完了後に以下の
 2. `.~/combo/install.sh`にて新バージョンをインストール
 
 ### 
-
-
-[combo-20261108154753](https://downloads.krugle.org/.archaea/combo-20261108154753.tar.gz)
