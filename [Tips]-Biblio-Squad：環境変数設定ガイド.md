@@ -1,4 +1,4 @@
-<html><head></head><body><h1><span>Tips ‐ Biblio / Squad / Flow Lite：環境変数設定ガイド</span></h1><h2><span>1. はじめに</span></h2><p><span>Krugle Biblio、Krugle Squad（Arcfact）および Flow Lite では、環境変数を設定することで、各種クラウド型AIサービスやローカル環境で稼働するLLM、VLM、Embeddingモデルを利用できます。</span></p><p><span>本ページでは、各製品におけるモデルの接続設定と、利用環境に応じた環境変数の設定例について解説します。</span></p><p><span>クラウド型AIサービスとローカル推論環境を組み合わせることで、処理性能、API利用コスト、情報セキュリティなどの要件に応じた柔軟なAI基盤の構成が可能です。</span></p><h3><span>対象製品と設定ファイル</span></h3>
+<html><head></head><body><h1><span>[Tips] Biblio / Squad / Flow Lite：環境変数設定ガイド</span></h1><h2><span>1. はじめに</span></h2><p><span>Krugle Biblio、Krugle Squad（Arcfact）および Flow Lite では、環境変数を設定することで、各種クラウド型AIサービスやローカル環境で稼働するLLM、VLM、Embeddingモデルを利用できます。</span></p><p><span>本ページでは、各製品におけるモデルの接続設定と、利用環境に応じた環境変数の設定例について解説します。</span></p><p><span>クラウド型AIサービスとローカル推論環境を組み合わせることで、処理性能、API利用コスト、情報セキュリティなどの要件に応じた柔軟なAI基盤の構成が可能です。</span></p><h3><span>対象製品と設定ファイル</span></h3>
 製品 | 設定ファイル | 設定対象
 -- | -- | --
 Flow Lite | /opt/flow-lite/.env | 画像解析モデル（VLM）
