@@ -10,7 +10,6 @@ Krugle Biblio v0.5.15、Krugle Squad v0.3.12のリリースノートを公開し
 Krugle Biblio v0.5.12、Krugle Squad v0.3.7のリリースノートを公開しました。
 * [Release Note - Biblio v0.5.12 / Squad 0.3.7](https://github.com/krugle-jp/Krugle-Library/wiki/Release-Note-%E2%80%90-Biblio-v0.5.12-Squad-v0.3.7)
 
-
 ## 2026.10.07更新
 Krugle Biblio v0.5.11、Krugle Squad v0.3.4リリースノートを公開しました。
 * [Release Note - Biblio v0.5.11 / Squad v0.3.4](https://github.com/krugle-jp/Krugle-Library/wiki/Release-Note-%E2%80%90-Biblio-v0.5.11---Squad-v0.3.4)
@@ -22,8 +21,8 @@ Krugle SquadとBiblioのリリースに伴い、各シナリオに即した導�
 * [Krugle Squad導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleSquad%E2%80%90Deployment%E2%80%90Guide)
 * [Krugle Combo(Biblio + Squad)導入手順書](https://github.com/krugle-jp/Krugle-Library/wiki/KrugleCombo%E2%80%90Deployment%E2%80%90Guide)
 
-* [[Tips]Biblio/SquadからAWS Bedrockモデルを使用する](https://github.com/krugle-jp/Krugle-Library/wiki/AWS%E2%80%90Bedrock%E2%80%90for%E2%80%90Biblio%E2%80%90Squad)
-* [[Tips]Biblioの埋め込みモデルにOllama/Qwen3-Embeddingを使用する](https://github.com/krugle-jp/Krugle-Library/wiki/Install%E2%80%90Ollama%E2%80%90Embedding%E2%80%90for%E2%80%90Biblio)
+* [Tips - Biblio/SquadからAWS Bedrockモデルを使用する](https://github.com/krugle-jp/Krugle-Library/wiki/AWS%E2%80%90Bedrock%E2%80%90for%E2%80%90Biblio%E2%80%90Squad)
+* [Tips - Biblioの埋め込みモデルにOllama/Qwen3-Embeddingを使用する](https://github.com/krugle-jp/Krugle-Library/wiki/Install%E2%80%90Ollama%E2%80%90Embedding%E2%80%90for%E2%80%90Biblio)
 ## 2026.04.02
 
 ### [リリースノート][Krugle AiOサーバ並びにKLiP v0.8.1](https://github.com/krugle-jp/Krugle-Library/wiki/%5B%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%88%5DKrugle-AiO%E3%82%B5%E3%83%BC%E3%83%90%E4%B8%A6%E3%81%B3%E3%81%ABKLiP%E3%80%80v0.8.1)を公開しました。
