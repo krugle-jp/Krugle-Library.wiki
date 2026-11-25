@@ -29,8 +29,7 @@ Krugle Biblio、Krugle Squad（Arcfact）および Flow Lite では、環境変�
 | ------------------ | ----------------- | ------------------- |
 | AWS Bedrock Mantle | Claude Haiku 4.5  | Bedrock / Anthropic |
 | さくらのAI Engine      | Kimi K2.6         | OpenAI互換API         |
-| Ollama             | Qwen3.5 / Qwen3.8 | OpenAI互換API         |
-| MLX                | Qwen3.8-27B       | OpenAI互換API         |
+| Ollama             | Qwen3.6 / Qwen3.8 | OpenAI互換API         |
 | MLX                | Muse-Glimmer-30B  | OpenAI互換API         |
 | Ollama             | Qwen3-Embedding   | Ollama API          |
 
@@ -284,7 +283,20 @@ MAX_EMBED_TOKENS=4096
 
 ## 5. Krugle Biblioのその他の推奨設定
 
-### 5.1. Source Scribeの処理対象ファイル数
+### 5.1. Biblio API - swagger-uiの有効化
+
+```dotenv
+ENABLE_SWAGGER=true
+```
+
+この環境変数を追記することにより、swagger-uiでBiblio(Archaea Server) APIのAPI仕様を参照することができます。
+
+公開先URL：　`http://<HOST>:8021/docs/`
+
+
+
+
+### 5.2. Source Scribeの処理対象ファイル数
 
 ```dotenv
 MAX_FILES_PER_TUT=250
@@ -303,7 +315,7 @@ MAX_FILES_PER_TUT=250
 
 ただし、ファイル数の増加に伴い、入力トークン数、推論処理時間、メモリ消費量、API利用コストが増加する可能性があります。
 
-### 5.2. ドキュメントのチャンクサイズ
+### 5.3. ドキュメントのチャンクサイズ
 
 ```dotenv
 CHUNK_SIZE=1200
