@@ -285,8 +285,8 @@ sudo ./install.sh
 Combo Gateway が利用する証明書を配置します。
 
 ```bash
-cp server.crt combo/ssl/server.crt
-cp server.key combo/ssl/server.key
+cp server.crt /opt/combo-gateway/ssl/server.crt
+cp server.key /opt/combo-gateway/ssl/server.key
 ```
 
 
