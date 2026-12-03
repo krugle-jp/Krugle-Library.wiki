@@ -162,6 +162,7 @@ sudo ss -lntp | grep 11434
 
 ```text
 0.0.0.0:11434
+*:11434
 ```
 
 ---
@@ -175,7 +176,7 @@ curl http://localhost:11434/api/tags
 モデルが未登録なら、例えば以下のように取得する。
 
 ```bash
-ollama pull qwen3-embedding:8b
+ollama pull qwen3-embedding:latest
 ```
 
 再確認する。
@@ -199,11 +200,14 @@ ip addr show docker0
 ```
 
 コンテナ内から疎通確認する。
-
+まずコンテナに移動。
 ```bash
 docker exec -it flow-api /bin/bash
+```
+curlコマンドでollamaへのアクセスができることを確認
+```bash
 curl http://172.17.0.1:11434/api/tags
-curl http://host.docker.internal/api/tags
+curl http://host.docker.internal:11434/api/tags
 ```
 この例ではKrugle Biblioが既に稼働中であることを想定してcontainer名に`flow-api`を使用した。
 
