@@ -1,3 +1,7 @@
+## 2026.12.07更新
+Krugle Biblio v0.5.16、Krugle Squad v0.3.17のリリースノートを公開しました。
+* [Release Note - Biblio v0.5.16 / Squad 0.3.17](https://github.com/krugle-jp/Krugle-Library/wiki/Release-Note-%E2%80%90-Biblio-v0.5.16-Squad-v0.3.17)
+
 ## 2026.11.25更新
 Krugle Biblio / Squad / Flow-liteの環境変数設定ガイドを公開しました。
 * [Tips - Biblio / Squad 環境変数設定ガイド](https://github.com/krugle-jp/Krugle-Library/wiki/%5BTips%5D-Biblio-Squad%EF%BC%9A%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0%E8%A8%AD%E5%AE%9A%E3%82%AC%E3%82%A4%E3%83%89)
