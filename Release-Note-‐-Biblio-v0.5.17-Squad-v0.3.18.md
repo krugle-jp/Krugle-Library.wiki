@@ -138,9 +138,6 @@
 ```
 ALLOW_INSECURE_DEFAULTS=true
 ```
-4. 本バージョンでは画面上のバージョン表記に誤りがある、v0.3.16と表示される不具合が報告されています。あくまでも表示上の不具合であり、実際のバージョンは更新されておりますので、ご了承のほどお願いいたします。
-<img width="234" height="81" alt="image" src="https://github.com/user-attachments/assets/275006b0-8a9f-43bc-bc56-2ad53f3f7d20" />
-
 
 
 ### 改善
