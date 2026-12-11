@@ -253,7 +253,7 @@ Anthropicモデルを利用する場合
 ```dotenv
 ### MULTI MODAL LLM
 MULTI_MODAL_LLM_BINDING=bedrock
-MULTI_MODAL_LLM_MODEL=moonshotai.kimi-k2.5
+MULTI_MODAL_LLM_MODEL=anthropic.claude-haiku-4-5
 MULTI_MODAL_LLM_BINDING_HOST=https://bedrock-mantle.ap-northeast-1.api.aws/anthropic
 MULTI_MODAL_LLM_BINDING_API_KEY=<Bedrock API Key>
 
